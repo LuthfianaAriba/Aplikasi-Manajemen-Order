@@ -1,0 +1,3763 @@
+{
+  "metadata": {
+    "case_id": "case_03_pohon_tumbang_regol",
+    "title": "Pohon Tumbang Jl. Pasirluyu Selatan (Alun-alun Regol), Bandung",
+    "description": "Kompas 4/3/2026: dua pohon tumbang menutup Jl. Pasirluyu Selatan sekitar pukul 14.00 WIB. Bobot edge = jarak (m) x faktor kepadatan lalu lintas, faktor = waktu tempuh jam sibuk / waktu tempuh lancar (Google Maps). Faktor 1,12 koridor utama dan 1,57 koridor timur dari data Google Maps; 1,12 jalur barat non-gang adalah asumsi (pendekatan koridor utama); 1,5 gang masih angka sementara (menunggu data regulasi lebar jalan). Lihat kolom sumber_faktor. ID node pakai huruf; HARUS diberi tanda kutip di YAML (mis. 'N') karena N/Y dibaca sebagai boolean.",
+    "algorithm": "StaticDijkstra"
+  },
+  "total_steps": 43,
+  "initial_topology": {
+    "nodes": [
+      {
+        "id": "A",
+        "label": "Start - Warung Pak Iyus",
+        "pos": [
+          27.7,
+          -53.1
+        ]
+      },
+      {
+        "id": "B",
+        "label": "Pasirluyu Selatan (selatan)",
+        "pos": [
+          27.0,
+          -39.3
+        ]
+      },
+      {
+        "id": "C",
+        "label": "Pasirluyu Selatan (utara)",
+        "pos": [
+          26.7,
+          -32.4
+        ]
+      },
+      {
+        "id": "D",
+        "label": "Pasir Luyu Hilir",
+        "pos": [
+          27.4,
+          -20.0
+        ]
+      },
+      {
+        "id": "E",
+        "label": "Goal - ARASSO/BKR",
+        "pos": [
+          18.5,
+          -7.0
+        ]
+      },
+      {
+        "id": "F",
+        "label": "Pasirluyu Timur",
+        "pos": [
+          8.3,
+          -38.3
+        ]
+      },
+      {
+        "id": "G",
+        "label": "Pasir Salam",
+        "pos": [
+          8.0,
+          -30.0
+        ]
+      },
+      {
+        "id": "H",
+        "label": "Pasir Salam",
+        "pos": [
+          21.8,
+          -30.7
+        ]
+      },
+      {
+        "id": "I",
+        "label": "Jl. Nasional III",
+        "pos": [
+          46.4,
+          -54.3
+        ]
+      },
+      {
+        "id": "J",
+        "label": "persimpangan",
+        "pos": [
+          54.1,
+          -24.3
+        ]
+      },
+      {
+        "id": "K",
+        "label": "persimpangan",
+        "pos": [
+          33.5,
+          -2.4
+        ]
+      },
+      {
+        "id": "L",
+        "label": "Kembar Mas",
+        "pos": [
+          19.8,
+          -49.0
+        ]
+      },
+      {
+        "id": "M",
+        "label": "Kembar Mas",
+        "pos": [
+          17.0,
+          -48.7
+        ]
+      },
+      {
+        "id": "N",
+        "label": "Kembar Mas",
+        "pos": [
+          19.6,
+          -39.1
+        ]
+      },
+      {
+        "id": "O",
+        "label": "Kembar Mas",
+        "pos": [
+          17.1,
+          -39.1
+        ]
+      },
+      {
+        "id": "P",
+        "label": "Pasirluyu Timur",
+        "pos": [
+          8.0,
+          -35.9
+        ]
+      },
+      {
+        "id": "Q",
+        "label": "Pasir Salam",
+        "pos": [
+          14.7,
+          -30.6
+        ]
+      },
+      {
+        "id": "R",
+        "label": "Jl. BKR",
+        "pos": [
+          7.8,
+          -6.5
+        ]
+      },
+      {
+        "id": "S",
+        "label": "persimpangan",
+        "pos": [
+          35.1,
+          -32.2
+        ]
+      },
+      {
+        "id": "T",
+        "label": "persimpangan",
+        "pos": [
+          36.1,
+          -27.7
+        ]
+      },
+      {
+        "id": "U",
+        "label": "persimpangan",
+        "pos": [
+          47.4,
+          -17.5
+        ]
+      },
+      {
+        "id": "V",
+        "label": "persimpangan",
+        "pos": [
+          39.5,
+          -9.0
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "from": "A",
+        "to": "B",
+        "weight": 448.0
+      },
+      {
+        "from": "A",
+        "to": "I",
+        "weight": 785.0
+      },
+      {
+        "from": "B",
+        "to": "A",
+        "weight": 448.0
+      },
+      {
+        "from": "B",
+        "to": "C",
+        "weight": 99999.0
+      },
+      {
+        "from": "B",
+        "to": "N",
+        "weight": 225.0
+      },
+      {
+        "from": "C",
+        "to": "B",
+        "weight": 212.8
+      },
+      {
+        "from": "C",
+        "to": "D",
+        "weight": 212.8
+      },
+      {
+        "from": "C",
+        "to": "H",
+        "weight": 190.4
+      },
+      {
+        "from": "D",
+        "to": "C",
+        "weight": 212.8
+      },
+      {
+        "from": "D",
+        "to": "E",
+        "weight": 728.0
+      },
+      {
+        "from": "D",
+        "to": "H",
+        "weight": 780.0
+      },
+      {
+        "from": "E",
+        "to": "D",
+        "weight": 728.0
+      },
+      {
+        "from": "E",
+        "to": "R",
+        "weight": 302.4
+      },
+      {
+        "from": "E",
+        "to": "K",
+        "weight": 549.5
+      },
+      {
+        "from": "F",
+        "to": "O",
+        "weight": 300.0
+      },
+      {
+        "from": "F",
+        "to": "P",
+        "weight": 76.16
+      },
+      {
+        "from": "G",
+        "to": "P",
+        "weight": 224.0
+      },
+      {
+        "from": "G",
+        "to": "Q",
+        "weight": 268.8
+      },
+      {
+        "from": "G",
+        "to": "R",
+        "weight": 672.0
+      },
+      {
+        "from": "H",
+        "to": "Q",
+        "weight": 201.6
+      },
+      {
+        "from": "H",
+        "to": "C",
+        "weight": 190.4
+      },
+      {
+        "from": "H",
+        "to": "D",
+        "weight": 780.0
+      },
+      {
+        "from": "I",
+        "to": "A",
+        "weight": 785.0
+      },
+      {
+        "from": "I",
+        "to": "S",
+        "weight": 1177.5
+      },
+      {
+        "from": "I",
+        "to": "J",
+        "weight": 1334.5
+      },
+      {
+        "from": "J",
+        "to": "I",
+        "weight": 1334.5
+      },
+      {
+        "from": "J",
+        "to": "U",
+        "weight": 376.8
+      },
+      {
+        "from": "K",
+        "to": "V",
+        "weight": 376.8
+      },
+      {
+        "from": "K",
+        "to": "E",
+        "weight": 549.5
+      },
+      {
+        "from": "L",
+        "to": "N",
+        "weight": 405.0
+      },
+      {
+        "from": "L",
+        "to": "M",
+        "weight": 82.5
+      },
+      {
+        "from": "M",
+        "to": "O",
+        "weight": 390.0
+      },
+      {
+        "from": "M",
+        "to": "L",
+        "weight": 82.5
+      },
+      {
+        "from": "N",
+        "to": "B",
+        "weight": 225.0
+      },
+      {
+        "from": "N",
+        "to": "O",
+        "weight": 82.5
+      },
+      {
+        "from": "N",
+        "to": "L",
+        "weight": 405.0
+      },
+      {
+        "from": "O",
+        "to": "N",
+        "weight": 82.5
+      },
+      {
+        "from": "O",
+        "to": "F",
+        "weight": 300.0
+      },
+      {
+        "from": "O",
+        "to": "M",
+        "weight": 390.0
+      },
+      {
+        "from": "P",
+        "to": "F",
+        "weight": 76.16
+      },
+      {
+        "from": "P",
+        "to": "G",
+        "weight": 224.0
+      },
+      {
+        "from": "Q",
+        "to": "G",
+        "weight": 268.8
+      },
+      {
+        "from": "Q",
+        "to": "H",
+        "weight": 201.6
+      },
+      {
+        "from": "R",
+        "to": "G",
+        "weight": 672.0
+      },
+      {
+        "from": "R",
+        "to": "E",
+        "weight": 302.4
+      },
+      {
+        "from": "S",
+        "to": "I",
+        "weight": 1177.5
+      },
+      {
+        "from": "S",
+        "to": "T",
+        "weight": 188.4
+      },
+      {
+        "from": "T",
+        "to": "S",
+        "weight": 188.4
+      },
+      {
+        "from": "T",
+        "to": "U",
+        "weight": 706.5
+      },
+      {
+        "from": "U",
+        "to": "T",
+        "weight": 706.5
+      },
+      {
+        "from": "U",
+        "to": "V",
+        "weight": 471.0
+      },
+      {
+        "from": "U",
+        "to": "J",
+        "weight": 376.8
+      },
+      {
+        "from": "V",
+        "to": "U",
+        "weight": 471.0
+      },
+      {
+        "from": "V",
+        "to": "K",
+        "weight": 376.8
+      }
+    ]
+  },
+  "raw_quantitative_trace": [
+    {
+      "step": 1,
+      "event_type": "INITIALIZATION",
+      "mutations": {
+        "start_node": "A",
+        "distance_table": {
+          "A": 0,
+          "B": "inf",
+          "C": "inf",
+          "D": "inf",
+          "E": "inf",
+          "F": "inf",
+          "G": "inf",
+          "H": "inf",
+          "I": "inf",
+          "J": "inf",
+          "K": "inf",
+          "L": "inf",
+          "M": "inf",
+          "N": "inf",
+          "O": "inf",
+          "P": "inf",
+          "Q": "inf",
+          "R": "inf",
+          "S": "inf",
+          "T": "inf",
+          "U": "inf",
+          "V": "inf"
+        },
+        "priority_queue": [
+          [
+            0,
+            "A"
+          ]
+        ]
+      }
+    },
+    {
+      "step": 2,
+      "event_type": "RELAX_EDGE",
+      "mutations": {
+        "current_node": "A",
+        "evaluated_edge": [
+          "A",
+          "B"
+        ],
+        "edge_weight": 448.0,
+        "old_dist": "inf",
+        "new_dist": 448.0,
+        "priority_queue": [
+          [
+            448.0,
+            "B"
+          ]
+        ],
+        "distance_table": {
+          "A": 0,
+          "B": 448.0,
+          "C": "inf",
+          "D": "inf",
+          "E": "inf",
+          "F": "inf",
+          "G": "inf",
+          "H": "inf",
+          "I": "inf",
+          "J": "inf",
+          "K": "inf",
+          "L": "inf",
+          "M": "inf",
+          "N": "inf",
+          "O": "inf",
+          "P": "inf",
+          "Q": "inf",
+          "R": "inf",
+          "S": "inf",
+          "T": "inf",
+          "U": "inf",
+          "V": "inf"
+        },
+        "parent_table": {
+          "A": null,
+          "B": "A",
+          "C": null,
+          "D": null,
+          "E": null,
+          "F": null,
+          "G": null,
+          "H": null,
+          "I": null,
+          "J": null,
+          "K": null,
+          "L": null,
+          "M": null,
+          "N": null,
+          "O": null,
+          "P": null,
+          "Q": null,
+          "R": null,
+          "S": null,
+          "T": null,
+          "U": null,
+          "V": null
+        }
+      }
+    },
+    {
+      "step": 3,
+      "event_type": "RELAX_EDGE",
+      "mutations": {
+        "current_node": "A",
+        "evaluated_edge": [
+          "A",
+          "I"
+        ],
+        "edge_weight": 785.0,
+        "old_dist": "inf",
+        "new_dist": 785.0,
+        "priority_queue": [
+          [
+            448.0,
+            "B"
+          ],
+          [
+            785.0,
+            "I"
+          ]
+        ],
+        "distance_table": {
+          "A": 0,
+          "B": 448.0,
+          "C": "inf",
+          "D": "inf",
+          "E": "inf",
+          "F": "inf",
+          "G": "inf",
+          "H": "inf",
+          "I": 785.0,
+          "J": "inf",
+          "K": "inf",
+          "L": "inf",
+          "M": "inf",
+          "N": "inf",
+          "O": "inf",
+          "P": "inf",
+          "Q": "inf",
+          "R": "inf",
+          "S": "inf",
+          "T": "inf",
+          "U": "inf",
+          "V": "inf"
+        },
+        "parent_table": {
+          "A": null,
+          "B": "A",
+          "C": null,
+          "D": null,
+          "E": null,
+          "F": null,
+          "G": null,
+          "H": null,
+          "I": "A",
+          "J": null,
+          "K": null,
+          "L": null,
+          "M": null,
+          "N": null,
+          "O": null,
+          "P": null,
+          "Q": null,
+          "R": null,
+          "S": null,
+          "T": null,
+          "U": null,
+          "V": null
+        }
+      }
+    },
+    {
+      "step": 4,
+      "event_type": "RELAX_EDGE",
+      "mutations": {
+        "current_node": "B",
+        "evaluated_edge": [
+          "B",
+          "C"
+        ],
+        "edge_weight": 212.8,
+        "old_dist": "inf",
+        "new_dist": 660.8,
+        "priority_queue": [
+          [
+            660.8,
+            "C"
+          ],
+          [
+            785.0,
+            "I"
+          ]
+        ],
+        "distance_table": {
+          "A": 0,
+          "B": 448.0,
+          "C": 660.8,
+          "D": "inf",
+          "E": "inf",
+          "F": "inf",
+          "G": "inf",
+          "H": "inf",
+          "I": 785.0,
+          "J": "inf",
+          "K": "inf",
+          "L": "inf",
+          "M": "inf",
+          "N": "inf",
+          "O": "inf",
+          "P": "inf",
+          "Q": "inf",
+          "R": "inf",
+          "S": "inf",
+          "T": "inf",
+          "U": "inf",
+          "V": "inf"
+        },
+        "parent_table": {
+          "A": null,
+          "B": "A",
+          "C": "B",
+          "D": null,
+          "E": null,
+          "F": null,
+          "G": null,
+          "H": null,
+          "I": "A",
+          "J": null,
+          "K": null,
+          "L": null,
+          "M": null,
+          "N": null,
+          "O": null,
+          "P": null,
+          "Q": null,
+          "R": null,
+          "S": null,
+          "T": null,
+          "U": null,
+          "V": null
+        }
+      }
+    },
+    {
+      "step": 5,
+      "event_type": "RELAX_EDGE",
+      "mutations": {
+        "current_node": "B",
+        "evaluated_edge": [
+          "B",
+          "N"
+        ],
+        "edge_weight": 225.0,
+        "old_dist": "inf",
+        "new_dist": 673.0,
+        "priority_queue": [
+          [
+            660.8,
+            "C"
+          ],
+          [
+            785.0,
+            "I"
+          ],
+          [
+            673.0,
+            "N"
+          ]
+        ],
+        "distance_table": {
+          "A": 0,
+          "B": 448.0,
+          "C": 660.8,
+          "D": "inf",
+          "E": "inf",
+          "F": "inf",
+          "G": "inf",
+          "H": "inf",
+          "I": 785.0,
+          "J": "inf",
+          "K": "inf",
+          "L": "inf",
+          "M": "inf",
+          "N": 673.0,
+          "O": "inf",
+          "P": "inf",
+          "Q": "inf",
+          "R": "inf",
+          "S": "inf",
+          "T": "inf",
+          "U": "inf",
+          "V": "inf"
+        },
+        "parent_table": {
+          "A": null,
+          "B": "A",
+          "C": "B",
+          "D": null,
+          "E": null,
+          "F": null,
+          "G": null,
+          "H": null,
+          "I": "A",
+          "J": null,
+          "K": null,
+          "L": null,
+          "M": null,
+          "N": "B",
+          "O": null,
+          "P": null,
+          "Q": null,
+          "R": null,
+          "S": null,
+          "T": null,
+          "U": null,
+          "V": null
+        }
+      }
+    },
+    {
+      "step": 6,
+      "event_type": "RELAX_EDGE",
+      "mutations": {
+        "current_node": "C",
+        "evaluated_edge": [
+          "C",
+          "D"
+        ],
+        "edge_weight": 212.8,
+        "old_dist": "inf",
+        "new_dist": 873.5999999999999,
+        "priority_queue": [
+          [
+            673.0,
+            "N"
+          ],
+          [
+            785.0,
+            "I"
+          ],
+          [
+            873.5999999999999,
+            "D"
+          ]
+        ],
+        "distance_table": {
+          "A": 0,
+          "B": 448.0,
+          "C": 660.8,
+          "D": 873.5999999999999,
+          "E": "inf",
+          "F": "inf",
+          "G": "inf",
+          "H": "inf",
+          "I": 785.0,
+          "J": "inf",
+          "K": "inf",
+          "L": "inf",
+          "M": "inf",
+          "N": 673.0,
+          "O": "inf",
+          "P": "inf",
+          "Q": "inf",
+          "R": "inf",
+          "S": "inf",
+          "T": "inf",
+          "U": "inf",
+          "V": "inf"
+        },
+        "parent_table": {
+          "A": null,
+          "B": "A",
+          "C": "B",
+          "D": "C",
+          "E": null,
+          "F": null,
+          "G": null,
+          "H": null,
+          "I": "A",
+          "J": null,
+          "K": null,
+          "L": null,
+          "M": null,
+          "N": "B",
+          "O": null,
+          "P": null,
+          "Q": null,
+          "R": null,
+          "S": null,
+          "T": null,
+          "U": null,
+          "V": null
+        }
+      }
+    },
+    {
+      "step": 7,
+      "event_type": "RELAX_EDGE",
+      "mutations": {
+        "current_node": "C",
+        "evaluated_edge": [
+          "C",
+          "H"
+        ],
+        "edge_weight": 190.4,
+        "old_dist": "inf",
+        "new_dist": 851.1999999999999,
+        "priority_queue": [
+          [
+            673.0,
+            "N"
+          ],
+          [
+            785.0,
+            "I"
+          ],
+          [
+            873.5999999999999,
+            "D"
+          ],
+          [
+            851.1999999999999,
+            "H"
+          ]
+        ],
+        "distance_table": {
+          "A": 0,
+          "B": 448.0,
+          "C": 660.8,
+          "D": 873.5999999999999,
+          "E": "inf",
+          "F": "inf",
+          "G": "inf",
+          "H": 851.1999999999999,
+          "I": 785.0,
+          "J": "inf",
+          "K": "inf",
+          "L": "inf",
+          "M": "inf",
+          "N": 673.0,
+          "O": "inf",
+          "P": "inf",
+          "Q": "inf",
+          "R": "inf",
+          "S": "inf",
+          "T": "inf",
+          "U": "inf",
+          "V": "inf"
+        },
+        "parent_table": {
+          "A": null,
+          "B": "A",
+          "C": "B",
+          "D": "C",
+          "E": null,
+          "F": null,
+          "G": null,
+          "H": "C",
+          "I": "A",
+          "J": null,
+          "K": null,
+          "L": null,
+          "M": null,
+          "N": "B",
+          "O": null,
+          "P": null,
+          "Q": null,
+          "R": null,
+          "S": null,
+          "T": null,
+          "U": null,
+          "V": null
+        }
+      }
+    },
+    {
+      "step": 8,
+      "event_type": "RELAX_EDGE",
+      "mutations": {
+        "current_node": "N",
+        "evaluated_edge": [
+          "N",
+          "O"
+        ],
+        "edge_weight": 82.5,
+        "old_dist": "inf",
+        "new_dist": 755.5,
+        "priority_queue": [
+          [
+            755.5,
+            "O"
+          ],
+          [
+            785.0,
+            "I"
+          ],
+          [
+            873.5999999999999,
+            "D"
+          ],
+          [
+            851.1999999999999,
+            "H"
+          ]
+        ],
+        "distance_table": {
+          "A": 0,
+          "B": 448.0,
+          "C": 660.8,
+          "D": 873.5999999999999,
+          "E": "inf",
+          "F": "inf",
+          "G": "inf",
+          "H": 851.1999999999999,
+          "I": 785.0,
+          "J": "inf",
+          "K": "inf",
+          "L": "inf",
+          "M": "inf",
+          "N": 673.0,
+          "O": 755.5,
+          "P": "inf",
+          "Q": "inf",
+          "R": "inf",
+          "S": "inf",
+          "T": "inf",
+          "U": "inf",
+          "V": "inf"
+        },
+        "parent_table": {
+          "A": null,
+          "B": "A",
+          "C": "B",
+          "D": "C",
+          "E": null,
+          "F": null,
+          "G": null,
+          "H": "C",
+          "I": "A",
+          "J": null,
+          "K": null,
+          "L": null,
+          "M": null,
+          "N": "B",
+          "O": "N",
+          "P": null,
+          "Q": null,
+          "R": null,
+          "S": null,
+          "T": null,
+          "U": null,
+          "V": null
+        }
+      }
+    },
+    {
+      "step": 9,
+      "event_type": "RELAX_EDGE",
+      "mutations": {
+        "current_node": "N",
+        "evaluated_edge": [
+          "N",
+          "L"
+        ],
+        "edge_weight": 405.0,
+        "old_dist": "inf",
+        "new_dist": 1078.0,
+        "priority_queue": [
+          [
+            755.5,
+            "O"
+          ],
+          [
+            785.0,
+            "I"
+          ],
+          [
+            873.5999999999999,
+            "D"
+          ],
+          [
+            851.1999999999999,
+            "H"
+          ],
+          [
+            1078.0,
+            "L"
+          ]
+        ],
+        "distance_table": {
+          "A": 0,
+          "B": 448.0,
+          "C": 660.8,
+          "D": 873.5999999999999,
+          "E": "inf",
+          "F": "inf",
+          "G": "inf",
+          "H": 851.1999999999999,
+          "I": 785.0,
+          "J": "inf",
+          "K": "inf",
+          "L": 1078.0,
+          "M": "inf",
+          "N": 673.0,
+          "O": 755.5,
+          "P": "inf",
+          "Q": "inf",
+          "R": "inf",
+          "S": "inf",
+          "T": "inf",
+          "U": "inf",
+          "V": "inf"
+        },
+        "parent_table": {
+          "A": null,
+          "B": "A",
+          "C": "B",
+          "D": "C",
+          "E": null,
+          "F": null,
+          "G": null,
+          "H": "C",
+          "I": "A",
+          "J": null,
+          "K": null,
+          "L": "N",
+          "M": null,
+          "N": "B",
+          "O": "N",
+          "P": null,
+          "Q": null,
+          "R": null,
+          "S": null,
+          "T": null,
+          "U": null,
+          "V": null
+        }
+      }
+    },
+    {
+      "step": 10,
+      "event_type": "RELAX_EDGE",
+      "mutations": {
+        "current_node": "O",
+        "evaluated_edge": [
+          "O",
+          "F"
+        ],
+        "edge_weight": 300.0,
+        "old_dist": "inf",
+        "new_dist": 1055.5,
+        "priority_queue": [
+          [
+            785.0,
+            "I"
+          ],
+          [
+            851.1999999999999,
+            "H"
+          ],
+          [
+            873.5999999999999,
+            "D"
+          ],
+          [
+            1078.0,
+            "L"
+          ],
+          [
+            1055.5,
+            "F"
+          ]
+        ],
+        "distance_table": {
+          "A": 0,
+          "B": 448.0,
+          "C": 660.8,
+          "D": 873.5999999999999,
+          "E": "inf",
+          "F": 1055.5,
+          "G": "inf",
+          "H": 851.1999999999999,
+          "I": 785.0,
+          "J": "inf",
+          "K": "inf",
+          "L": 1078.0,
+          "M": "inf",
+          "N": 673.0,
+          "O": 755.5,
+          "P": "inf",
+          "Q": "inf",
+          "R": "inf",
+          "S": "inf",
+          "T": "inf",
+          "U": "inf",
+          "V": "inf"
+        },
+        "parent_table": {
+          "A": null,
+          "B": "A",
+          "C": "B",
+          "D": "C",
+          "E": null,
+          "F": "O",
+          "G": null,
+          "H": "C",
+          "I": "A",
+          "J": null,
+          "K": null,
+          "L": "N",
+          "M": null,
+          "N": "B",
+          "O": "N",
+          "P": null,
+          "Q": null,
+          "R": null,
+          "S": null,
+          "T": null,
+          "U": null,
+          "V": null
+        }
+      }
+    },
+    {
+      "step": 11,
+      "event_type": "RELAX_EDGE",
+      "mutations": {
+        "current_node": "O",
+        "evaluated_edge": [
+          "O",
+          "M"
+        ],
+        "edge_weight": 390.0,
+        "old_dist": "inf",
+        "new_dist": 1145.5,
+        "priority_queue": [
+          [
+            785.0,
+            "I"
+          ],
+          [
+            851.1999999999999,
+            "H"
+          ],
+          [
+            873.5999999999999,
+            "D"
+          ],
+          [
+            1078.0,
+            "L"
+          ],
+          [
+            1055.5,
+            "F"
+          ],
+          [
+            1145.5,
+            "M"
+          ]
+        ],
+        "distance_table": {
+          "A": 0,
+          "B": 448.0,
+          "C": 660.8,
+          "D": 873.5999999999999,
+          "E": "inf",
+          "F": 1055.5,
+          "G": "inf",
+          "H": 851.1999999999999,
+          "I": 785.0,
+          "J": "inf",
+          "K": "inf",
+          "L": 1078.0,
+          "M": 1145.5,
+          "N": 673.0,
+          "O": 755.5,
+          "P": "inf",
+          "Q": "inf",
+          "R": "inf",
+          "S": "inf",
+          "T": "inf",
+          "U": "inf",
+          "V": "inf"
+        },
+        "parent_table": {
+          "A": null,
+          "B": "A",
+          "C": "B",
+          "D": "C",
+          "E": null,
+          "F": "O",
+          "G": null,
+          "H": "C",
+          "I": "A",
+          "J": null,
+          "K": null,
+          "L": "N",
+          "M": "O",
+          "N": "B",
+          "O": "N",
+          "P": null,
+          "Q": null,
+          "R": null,
+          "S": null,
+          "T": null,
+          "U": null,
+          "V": null
+        }
+      }
+    },
+    {
+      "step": 12,
+      "event_type": "RELAX_EDGE",
+      "mutations": {
+        "current_node": "I",
+        "evaluated_edge": [
+          "I",
+          "S"
+        ],
+        "edge_weight": 1177.5,
+        "old_dist": "inf",
+        "new_dist": 1962.5,
+        "priority_queue": [
+          [
+            851.1999999999999,
+            "H"
+          ],
+          [
+            1055.5,
+            "F"
+          ],
+          [
+            873.5999999999999,
+            "D"
+          ],
+          [
+            1078.0,
+            "L"
+          ],
+          [
+            1145.5,
+            "M"
+          ],
+          [
+            1962.5,
+            "S"
+          ]
+        ],
+        "distance_table": {
+          "A": 0,
+          "B": 448.0,
+          "C": 660.8,
+          "D": 873.5999999999999,
+          "E": "inf",
+          "F": 1055.5,
+          "G": "inf",
+          "H": 851.1999999999999,
+          "I": 785.0,
+          "J": "inf",
+          "K": "inf",
+          "L": 1078.0,
+          "M": 1145.5,
+          "N": 673.0,
+          "O": 755.5,
+          "P": "inf",
+          "Q": "inf",
+          "R": "inf",
+          "S": 1962.5,
+          "T": "inf",
+          "U": "inf",
+          "V": "inf"
+        },
+        "parent_table": {
+          "A": null,
+          "B": "A",
+          "C": "B",
+          "D": "C",
+          "E": null,
+          "F": "O",
+          "G": null,
+          "H": "C",
+          "I": "A",
+          "J": null,
+          "K": null,
+          "L": "N",
+          "M": "O",
+          "N": "B",
+          "O": "N",
+          "P": null,
+          "Q": null,
+          "R": null,
+          "S": "I",
+          "T": null,
+          "U": null,
+          "V": null
+        }
+      }
+    },
+    {
+      "step": 13,
+      "event_type": "RELAX_EDGE",
+      "mutations": {
+        "current_node": "I",
+        "evaluated_edge": [
+          "I",
+          "J"
+        ],
+        "edge_weight": 1334.5,
+        "old_dist": "inf",
+        "new_dist": 2119.5,
+        "priority_queue": [
+          [
+            851.1999999999999,
+            "H"
+          ],
+          [
+            1055.5,
+            "F"
+          ],
+          [
+            873.5999999999999,
+            "D"
+          ],
+          [
+            1078.0,
+            "L"
+          ],
+          [
+            1145.5,
+            "M"
+          ],
+          [
+            1962.5,
+            "S"
+          ],
+          [
+            2119.5,
+            "J"
+          ]
+        ],
+        "distance_table": {
+          "A": 0,
+          "B": 448.0,
+          "C": 660.8,
+          "D": 873.5999999999999,
+          "E": "inf",
+          "F": 1055.5,
+          "G": "inf",
+          "H": 851.1999999999999,
+          "I": 785.0,
+          "J": 2119.5,
+          "K": "inf",
+          "L": 1078.0,
+          "M": 1145.5,
+          "N": 673.0,
+          "O": 755.5,
+          "P": "inf",
+          "Q": "inf",
+          "R": "inf",
+          "S": 1962.5,
+          "T": "inf",
+          "U": "inf",
+          "V": "inf"
+        },
+        "parent_table": {
+          "A": null,
+          "B": "A",
+          "C": "B",
+          "D": "C",
+          "E": null,
+          "F": "O",
+          "G": null,
+          "H": "C",
+          "I": "A",
+          "J": "I",
+          "K": null,
+          "L": "N",
+          "M": "O",
+          "N": "B",
+          "O": "N",
+          "P": null,
+          "Q": null,
+          "R": null,
+          "S": "I",
+          "T": null,
+          "U": null,
+          "V": null
+        }
+      }
+    },
+    {
+      "step": 14,
+      "event_type": "RELAX_EDGE",
+      "mutations": {
+        "current_node": "H",
+        "evaluated_edge": [
+          "H",
+          "Q"
+        ],
+        "edge_weight": 201.6,
+        "old_dist": "inf",
+        "new_dist": 1052.8,
+        "priority_queue": [
+          [
+            873.5999999999999,
+            "D"
+          ],
+          [
+            1055.5,
+            "F"
+          ],
+          [
+            1052.8,
+            "Q"
+          ],
+          [
+            1078.0,
+            "L"
+          ],
+          [
+            1145.5,
+            "M"
+          ],
+          [
+            2119.5,
+            "J"
+          ],
+          [
+            1962.5,
+            "S"
+          ]
+        ],
+        "distance_table": {
+          "A": 0,
+          "B": 448.0,
+          "C": 660.8,
+          "D": 873.5999999999999,
+          "E": "inf",
+          "F": 1055.5,
+          "G": "inf",
+          "H": 851.1999999999999,
+          "I": 785.0,
+          "J": 2119.5,
+          "K": "inf",
+          "L": 1078.0,
+          "M": 1145.5,
+          "N": 673.0,
+          "O": 755.5,
+          "P": "inf",
+          "Q": 1052.8,
+          "R": "inf",
+          "S": 1962.5,
+          "T": "inf",
+          "U": "inf",
+          "V": "inf"
+        },
+        "parent_table": {
+          "A": null,
+          "B": "A",
+          "C": "B",
+          "D": "C",
+          "E": null,
+          "F": "O",
+          "G": null,
+          "H": "C",
+          "I": "A",
+          "J": "I",
+          "K": null,
+          "L": "N",
+          "M": "O",
+          "N": "B",
+          "O": "N",
+          "P": null,
+          "Q": "H",
+          "R": null,
+          "S": "I",
+          "T": null,
+          "U": null,
+          "V": null
+        }
+      }
+    },
+    {
+      "step": 15,
+      "event_type": "RELAX_EDGE",
+      "mutations": {
+        "current_node": "D",
+        "evaluated_edge": [
+          "D",
+          "E"
+        ],
+        "edge_weight": 728.0,
+        "old_dist": "inf",
+        "new_dist": 1601.6,
+        "priority_queue": [
+          [
+            1052.8,
+            "Q"
+          ],
+          [
+            1055.5,
+            "F"
+          ],
+          [
+            1601.6,
+            "E"
+          ],
+          [
+            1078.0,
+            "L"
+          ],
+          [
+            1145.5,
+            "M"
+          ],
+          [
+            2119.5,
+            "J"
+          ],
+          [
+            1962.5,
+            "S"
+          ]
+        ],
+        "distance_table": {
+          "A": 0,
+          "B": 448.0,
+          "C": 660.8,
+          "D": 873.5999999999999,
+          "E": 1601.6,
+          "F": 1055.5,
+          "G": "inf",
+          "H": 851.1999999999999,
+          "I": 785.0,
+          "J": 2119.5,
+          "K": "inf",
+          "L": 1078.0,
+          "M": 1145.5,
+          "N": 673.0,
+          "O": 755.5,
+          "P": "inf",
+          "Q": 1052.8,
+          "R": "inf",
+          "S": 1962.5,
+          "T": "inf",
+          "U": "inf",
+          "V": "inf"
+        },
+        "parent_table": {
+          "A": null,
+          "B": "A",
+          "C": "B",
+          "D": "C",
+          "E": "D",
+          "F": "O",
+          "G": null,
+          "H": "C",
+          "I": "A",
+          "J": "I",
+          "K": null,
+          "L": "N",
+          "M": "O",
+          "N": "B",
+          "O": "N",
+          "P": null,
+          "Q": "H",
+          "R": null,
+          "S": "I",
+          "T": null,
+          "U": null,
+          "V": null
+        }
+      }
+    },
+    {
+      "step": 16,
+      "event_type": "RELAX_EDGE",
+      "mutations": {
+        "current_node": "Q",
+        "evaluated_edge": [
+          "Q",
+          "G"
+        ],
+        "edge_weight": 268.8,
+        "old_dist": "inf",
+        "new_dist": 1321.6,
+        "priority_queue": [
+          [
+            1055.5,
+            "F"
+          ],
+          [
+            1078.0,
+            "L"
+          ],
+          [
+            1321.6,
+            "G"
+          ],
+          [
+            1962.5,
+            "S"
+          ],
+          [
+            1145.5,
+            "M"
+          ],
+          [
+            2119.5,
+            "J"
+          ],
+          [
+            1601.6,
+            "E"
+          ]
+        ],
+        "distance_table": {
+          "A": 0,
+          "B": 448.0,
+          "C": 660.8,
+          "D": 873.5999999999999,
+          "E": 1601.6,
+          "F": 1055.5,
+          "G": 1321.6,
+          "H": 851.1999999999999,
+          "I": 785.0,
+          "J": 2119.5,
+          "K": "inf",
+          "L": 1078.0,
+          "M": 1145.5,
+          "N": 673.0,
+          "O": 755.5,
+          "P": "inf",
+          "Q": 1052.8,
+          "R": "inf",
+          "S": 1962.5,
+          "T": "inf",
+          "U": "inf",
+          "V": "inf"
+        },
+        "parent_table": {
+          "A": null,
+          "B": "A",
+          "C": "B",
+          "D": "C",
+          "E": "D",
+          "F": "O",
+          "G": "Q",
+          "H": "C",
+          "I": "A",
+          "J": "I",
+          "K": null,
+          "L": "N",
+          "M": "O",
+          "N": "B",
+          "O": "N",
+          "P": null,
+          "Q": "H",
+          "R": null,
+          "S": "I",
+          "T": null,
+          "U": null,
+          "V": null
+        }
+      }
+    },
+    {
+      "step": 17,
+      "event_type": "RELAX_EDGE",
+      "mutations": {
+        "current_node": "F",
+        "evaluated_edge": [
+          "F",
+          "P"
+        ],
+        "edge_weight": 76.16,
+        "old_dist": "inf",
+        "new_dist": 1131.66,
+        "priority_queue": [
+          [
+            1078.0,
+            "L"
+          ],
+          [
+            1145.5,
+            "M"
+          ],
+          [
+            1131.66,
+            "P"
+          ],
+          [
+            1962.5,
+            "S"
+          ],
+          [
+            1601.6,
+            "E"
+          ],
+          [
+            2119.5,
+            "J"
+          ],
+          [
+            1321.6,
+            "G"
+          ]
+        ],
+        "distance_table": {
+          "A": 0,
+          "B": 448.0,
+          "C": 660.8,
+          "D": 873.5999999999999,
+          "E": 1601.6,
+          "F": 1055.5,
+          "G": 1321.6,
+          "H": 851.1999999999999,
+          "I": 785.0,
+          "J": 2119.5,
+          "K": "inf",
+          "L": 1078.0,
+          "M": 1145.5,
+          "N": 673.0,
+          "O": 755.5,
+          "P": 1131.66,
+          "Q": 1052.8,
+          "R": "inf",
+          "S": 1962.5,
+          "T": "inf",
+          "U": "inf",
+          "V": "inf"
+        },
+        "parent_table": {
+          "A": null,
+          "B": "A",
+          "C": "B",
+          "D": "C",
+          "E": "D",
+          "F": "O",
+          "G": "Q",
+          "H": "C",
+          "I": "A",
+          "J": "I",
+          "K": null,
+          "L": "N",
+          "M": "O",
+          "N": "B",
+          "O": "N",
+          "P": "F",
+          "Q": "H",
+          "R": null,
+          "S": "I",
+          "T": null,
+          "U": null,
+          "V": null
+        }
+      }
+    },
+    {
+      "step": 18,
+      "event_type": "RELAX_EDGE",
+      "mutations": {
+        "current_node": "G",
+        "evaluated_edge": [
+          "G",
+          "R"
+        ],
+        "edge_weight": 672.0,
+        "old_dist": "inf",
+        "new_dist": 1993.6,
+        "priority_queue": [
+          [
+            1601.6,
+            "E"
+          ],
+          [
+            1962.5,
+            "S"
+          ],
+          [
+            2119.5,
+            "J"
+          ],
+          [
+            1993.6,
+            "R"
+          ]
+        ],
+        "distance_table": {
+          "A": 0,
+          "B": 448.0,
+          "C": 660.8,
+          "D": 873.5999999999999,
+          "E": 1601.6,
+          "F": 1055.5,
+          "G": 1321.6,
+          "H": 851.1999999999999,
+          "I": 785.0,
+          "J": 2119.5,
+          "K": "inf",
+          "L": 1078.0,
+          "M": 1145.5,
+          "N": 673.0,
+          "O": 755.5,
+          "P": 1131.66,
+          "Q": 1052.8,
+          "R": 1993.6,
+          "S": 1962.5,
+          "T": "inf",
+          "U": "inf",
+          "V": "inf"
+        },
+        "parent_table": {
+          "A": null,
+          "B": "A",
+          "C": "B",
+          "D": "C",
+          "E": "D",
+          "F": "O",
+          "G": "Q",
+          "H": "C",
+          "I": "A",
+          "J": "I",
+          "K": null,
+          "L": "N",
+          "M": "O",
+          "N": "B",
+          "O": "N",
+          "P": "F",
+          "Q": "H",
+          "R": "G",
+          "S": "I",
+          "T": null,
+          "U": null,
+          "V": null
+        }
+      }
+    },
+    {
+      "step": 19,
+      "event_type": "PATH_FOUND",
+      "mutations": {
+        "target_node": "E",
+        "active_path": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "total_cost": 1601.6,
+        "distance_table": {
+          "A": 0,
+          "B": 448.0,
+          "C": 660.8,
+          "D": 873.5999999999999,
+          "E": 1601.6,
+          "F": 1055.5,
+          "G": 1321.6,
+          "H": 851.1999999999999,
+          "I": 785.0,
+          "J": 2119.5,
+          "K": "inf",
+          "L": 1078.0,
+          "M": 1145.5,
+          "N": 673.0,
+          "O": 755.5,
+          "P": 1131.66,
+          "Q": 1052.8,
+          "R": 1993.6,
+          "S": 1962.5,
+          "T": "inf",
+          "U": "inf",
+          "V": "inf"
+        }
+      }
+    },
+    {
+      "step": 20,
+      "event_type": "UPDATE_WEIGHT_EVENT",
+      "mutations": {
+        "target_edge": [
+          "B",
+          "C"
+        ],
+        "old_weight": 212.8,
+        "new_weight": 99999.0
+      }
+    },
+    {
+      "step": 21,
+      "event_type": "INITIALIZATION",
+      "mutations": {
+        "start_node": "A",
+        "distance_table": {
+          "A": 0,
+          "B": "inf",
+          "C": "inf",
+          "D": "inf",
+          "E": "inf",
+          "F": "inf",
+          "G": "inf",
+          "H": "inf",
+          "I": "inf",
+          "J": "inf",
+          "K": "inf",
+          "L": "inf",
+          "M": "inf",
+          "N": "inf",
+          "O": "inf",
+          "P": "inf",
+          "Q": "inf",
+          "R": "inf",
+          "S": "inf",
+          "T": "inf",
+          "U": "inf",
+          "V": "inf"
+        },
+        "priority_queue": [
+          [
+            0,
+            "A"
+          ]
+        ]
+      }
+    },
+    {
+      "step": 22,
+      "event_type": "RELAX_EDGE",
+      "mutations": {
+        "current_node": "A",
+        "evaluated_edge": [
+          "A",
+          "B"
+        ],
+        "edge_weight": 448.0,
+        "old_dist": "inf",
+        "new_dist": 448.0,
+        "priority_queue": [
+          [
+            448.0,
+            "B"
+          ]
+        ],
+        "distance_table": {
+          "A": 0,
+          "B": 448.0,
+          "C": "inf",
+          "D": "inf",
+          "E": "inf",
+          "F": "inf",
+          "G": "inf",
+          "H": "inf",
+          "I": "inf",
+          "J": "inf",
+          "K": "inf",
+          "L": "inf",
+          "M": "inf",
+          "N": "inf",
+          "O": "inf",
+          "P": "inf",
+          "Q": "inf",
+          "R": "inf",
+          "S": "inf",
+          "T": "inf",
+          "U": "inf",
+          "V": "inf"
+        },
+        "parent_table": {
+          "A": null,
+          "B": "A",
+          "C": null,
+          "D": null,
+          "E": null,
+          "F": null,
+          "G": null,
+          "H": null,
+          "I": null,
+          "J": null,
+          "K": null,
+          "L": null,
+          "M": null,
+          "N": null,
+          "O": null,
+          "P": null,
+          "Q": null,
+          "R": null,
+          "S": null,
+          "T": null,
+          "U": null,
+          "V": null
+        }
+      }
+    },
+    {
+      "step": 23,
+      "event_type": "RELAX_EDGE",
+      "mutations": {
+        "current_node": "A",
+        "evaluated_edge": [
+          "A",
+          "I"
+        ],
+        "edge_weight": 785.0,
+        "old_dist": "inf",
+        "new_dist": 785.0,
+        "priority_queue": [
+          [
+            448.0,
+            "B"
+          ],
+          [
+            785.0,
+            "I"
+          ]
+        ],
+        "distance_table": {
+          "A": 0,
+          "B": 448.0,
+          "C": "inf",
+          "D": "inf",
+          "E": "inf",
+          "F": "inf",
+          "G": "inf",
+          "H": "inf",
+          "I": 785.0,
+          "J": "inf",
+          "K": "inf",
+          "L": "inf",
+          "M": "inf",
+          "N": "inf",
+          "O": "inf",
+          "P": "inf",
+          "Q": "inf",
+          "R": "inf",
+          "S": "inf",
+          "T": "inf",
+          "U": "inf",
+          "V": "inf"
+        },
+        "parent_table": {
+          "A": null,
+          "B": "A",
+          "C": null,
+          "D": null,
+          "E": null,
+          "F": null,
+          "G": null,
+          "H": null,
+          "I": "A",
+          "J": null,
+          "K": null,
+          "L": null,
+          "M": null,
+          "N": null,
+          "O": null,
+          "P": null,
+          "Q": null,
+          "R": null,
+          "S": null,
+          "T": null,
+          "U": null,
+          "V": null
+        }
+      }
+    },
+    {
+      "step": 24,
+      "event_type": "RELAX_EDGE",
+      "mutations": {
+        "current_node": "B",
+        "evaluated_edge": [
+          "B",
+          "C"
+        ],
+        "edge_weight": 99999.0,
+        "old_dist": "inf",
+        "new_dist": 100447.0,
+        "priority_queue": [
+          [
+            785.0,
+            "I"
+          ],
+          [
+            100447.0,
+            "C"
+          ]
+        ],
+        "distance_table": {
+          "A": 0,
+          "B": 448.0,
+          "C": 100447.0,
+          "D": "inf",
+          "E": "inf",
+          "F": "inf",
+          "G": "inf",
+          "H": "inf",
+          "I": 785.0,
+          "J": "inf",
+          "K": "inf",
+          "L": "inf",
+          "M": "inf",
+          "N": "inf",
+          "O": "inf",
+          "P": "inf",
+          "Q": "inf",
+          "R": "inf",
+          "S": "inf",
+          "T": "inf",
+          "U": "inf",
+          "V": "inf"
+        },
+        "parent_table": {
+          "A": null,
+          "B": "A",
+          "C": "B",
+          "D": null,
+          "E": null,
+          "F": null,
+          "G": null,
+          "H": null,
+          "I": "A",
+          "J": null,
+          "K": null,
+          "L": null,
+          "M": null,
+          "N": null,
+          "O": null,
+          "P": null,
+          "Q": null,
+          "R": null,
+          "S": null,
+          "T": null,
+          "U": null,
+          "V": null
+        }
+      }
+    },
+    {
+      "step": 25,
+      "event_type": "RELAX_EDGE",
+      "mutations": {
+        "current_node": "B",
+        "evaluated_edge": [
+          "B",
+          "N"
+        ],
+        "edge_weight": 225.0,
+        "old_dist": "inf",
+        "new_dist": 673.0,
+        "priority_queue": [
+          [
+            673.0,
+            "N"
+          ],
+          [
+            100447.0,
+            "C"
+          ],
+          [
+            785.0,
+            "I"
+          ]
+        ],
+        "distance_table": {
+          "A": 0,
+          "B": 448.0,
+          "C": 100447.0,
+          "D": "inf",
+          "E": "inf",
+          "F": "inf",
+          "G": "inf",
+          "H": "inf",
+          "I": 785.0,
+          "J": "inf",
+          "K": "inf",
+          "L": "inf",
+          "M": "inf",
+          "N": 673.0,
+          "O": "inf",
+          "P": "inf",
+          "Q": "inf",
+          "R": "inf",
+          "S": "inf",
+          "T": "inf",
+          "U": "inf",
+          "V": "inf"
+        },
+        "parent_table": {
+          "A": null,
+          "B": "A",
+          "C": "B",
+          "D": null,
+          "E": null,
+          "F": null,
+          "G": null,
+          "H": null,
+          "I": "A",
+          "J": null,
+          "K": null,
+          "L": null,
+          "M": null,
+          "N": "B",
+          "O": null,
+          "P": null,
+          "Q": null,
+          "R": null,
+          "S": null,
+          "T": null,
+          "U": null,
+          "V": null
+        }
+      }
+    },
+    {
+      "step": 26,
+      "event_type": "RELAX_EDGE",
+      "mutations": {
+        "current_node": "N",
+        "evaluated_edge": [
+          "N",
+          "O"
+        ],
+        "edge_weight": 82.5,
+        "old_dist": "inf",
+        "new_dist": 755.5,
+        "priority_queue": [
+          [
+            755.5,
+            "O"
+          ],
+          [
+            100447.0,
+            "C"
+          ],
+          [
+            785.0,
+            "I"
+          ]
+        ],
+        "distance_table": {
+          "A": 0,
+          "B": 448.0,
+          "C": 100447.0,
+          "D": "inf",
+          "E": "inf",
+          "F": "inf",
+          "G": "inf",
+          "H": "inf",
+          "I": 785.0,
+          "J": "inf",
+          "K": "inf",
+          "L": "inf",
+          "M": "inf",
+          "N": 673.0,
+          "O": 755.5,
+          "P": "inf",
+          "Q": "inf",
+          "R": "inf",
+          "S": "inf",
+          "T": "inf",
+          "U": "inf",
+          "V": "inf"
+        },
+        "parent_table": {
+          "A": null,
+          "B": "A",
+          "C": "B",
+          "D": null,
+          "E": null,
+          "F": null,
+          "G": null,
+          "H": null,
+          "I": "A",
+          "J": null,
+          "K": null,
+          "L": null,
+          "M": null,
+          "N": "B",
+          "O": "N",
+          "P": null,
+          "Q": null,
+          "R": null,
+          "S": null,
+          "T": null,
+          "U": null,
+          "V": null
+        }
+      }
+    },
+    {
+      "step": 27,
+      "event_type": "RELAX_EDGE",
+      "mutations": {
+        "current_node": "N",
+        "evaluated_edge": [
+          "N",
+          "L"
+        ],
+        "edge_weight": 405.0,
+        "old_dist": "inf",
+        "new_dist": 1078.0,
+        "priority_queue": [
+          [
+            755.5,
+            "O"
+          ],
+          [
+            1078.0,
+            "L"
+          ],
+          [
+            785.0,
+            "I"
+          ],
+          [
+            100447.0,
+            "C"
+          ]
+        ],
+        "distance_table": {
+          "A": 0,
+          "B": 448.0,
+          "C": 100447.0,
+          "D": "inf",
+          "E": "inf",
+          "F": "inf",
+          "G": "inf",
+          "H": "inf",
+          "I": 785.0,
+          "J": "inf",
+          "K": "inf",
+          "L": 1078.0,
+          "M": "inf",
+          "N": 673.0,
+          "O": 755.5,
+          "P": "inf",
+          "Q": "inf",
+          "R": "inf",
+          "S": "inf",
+          "T": "inf",
+          "U": "inf",
+          "V": "inf"
+        },
+        "parent_table": {
+          "A": null,
+          "B": "A",
+          "C": "B",
+          "D": null,
+          "E": null,
+          "F": null,
+          "G": null,
+          "H": null,
+          "I": "A",
+          "J": null,
+          "K": null,
+          "L": "N",
+          "M": null,
+          "N": "B",
+          "O": "N",
+          "P": null,
+          "Q": null,
+          "R": null,
+          "S": null,
+          "T": null,
+          "U": null,
+          "V": null
+        }
+      }
+    },
+    {
+      "step": 28,
+      "event_type": "RELAX_EDGE",
+      "mutations": {
+        "current_node": "O",
+        "evaluated_edge": [
+          "O",
+          "F"
+        ],
+        "edge_weight": 300.0,
+        "old_dist": "inf",
+        "new_dist": 1055.5,
+        "priority_queue": [
+          [
+            785.0,
+            "I"
+          ],
+          [
+            1055.5,
+            "F"
+          ],
+          [
+            100447.0,
+            "C"
+          ],
+          [
+            1078.0,
+            "L"
+          ]
+        ],
+        "distance_table": {
+          "A": 0,
+          "B": 448.0,
+          "C": 100447.0,
+          "D": "inf",
+          "E": "inf",
+          "F": 1055.5,
+          "G": "inf",
+          "H": "inf",
+          "I": 785.0,
+          "J": "inf",
+          "K": "inf",
+          "L": 1078.0,
+          "M": "inf",
+          "N": 673.0,
+          "O": 755.5,
+          "P": "inf",
+          "Q": "inf",
+          "R": "inf",
+          "S": "inf",
+          "T": "inf",
+          "U": "inf",
+          "V": "inf"
+        },
+        "parent_table": {
+          "A": null,
+          "B": "A",
+          "C": "B",
+          "D": null,
+          "E": null,
+          "F": "O",
+          "G": null,
+          "H": null,
+          "I": "A",
+          "J": null,
+          "K": null,
+          "L": "N",
+          "M": null,
+          "N": "B",
+          "O": "N",
+          "P": null,
+          "Q": null,
+          "R": null,
+          "S": null,
+          "T": null,
+          "U": null,
+          "V": null
+        }
+      }
+    },
+    {
+      "step": 29,
+      "event_type": "RELAX_EDGE",
+      "mutations": {
+        "current_node": "O",
+        "evaluated_edge": [
+          "O",
+          "M"
+        ],
+        "edge_weight": 390.0,
+        "old_dist": "inf",
+        "new_dist": 1145.5,
+        "priority_queue": [
+          [
+            785.0,
+            "I"
+          ],
+          [
+            1055.5,
+            "F"
+          ],
+          [
+            100447.0,
+            "C"
+          ],
+          [
+            1078.0,
+            "L"
+          ],
+          [
+            1145.5,
+            "M"
+          ]
+        ],
+        "distance_table": {
+          "A": 0,
+          "B": 448.0,
+          "C": 100447.0,
+          "D": "inf",
+          "E": "inf",
+          "F": 1055.5,
+          "G": "inf",
+          "H": "inf",
+          "I": 785.0,
+          "J": "inf",
+          "K": "inf",
+          "L": 1078.0,
+          "M": 1145.5,
+          "N": 673.0,
+          "O": 755.5,
+          "P": "inf",
+          "Q": "inf",
+          "R": "inf",
+          "S": "inf",
+          "T": "inf",
+          "U": "inf",
+          "V": "inf"
+        },
+        "parent_table": {
+          "A": null,
+          "B": "A",
+          "C": "B",
+          "D": null,
+          "E": null,
+          "F": "O",
+          "G": null,
+          "H": null,
+          "I": "A",
+          "J": null,
+          "K": null,
+          "L": "N",
+          "M": "O",
+          "N": "B",
+          "O": "N",
+          "P": null,
+          "Q": null,
+          "R": null,
+          "S": null,
+          "T": null,
+          "U": null,
+          "V": null
+        }
+      }
+    },
+    {
+      "step": 30,
+      "event_type": "RELAX_EDGE",
+      "mutations": {
+        "current_node": "I",
+        "evaluated_edge": [
+          "I",
+          "S"
+        ],
+        "edge_weight": 1177.5,
+        "old_dist": "inf",
+        "new_dist": 1962.5,
+        "priority_queue": [
+          [
+            1055.5,
+            "F"
+          ],
+          [
+            1078.0,
+            "L"
+          ],
+          [
+            100447.0,
+            "C"
+          ],
+          [
+            1145.5,
+            "M"
+          ],
+          [
+            1962.5,
+            "S"
+          ]
+        ],
+        "distance_table": {
+          "A": 0,
+          "B": 448.0,
+          "C": 100447.0,
+          "D": "inf",
+          "E": "inf",
+          "F": 1055.5,
+          "G": "inf",
+          "H": "inf",
+          "I": 785.0,
+          "J": "inf",
+          "K": "inf",
+          "L": 1078.0,
+          "M": 1145.5,
+          "N": 673.0,
+          "O": 755.5,
+          "P": "inf",
+          "Q": "inf",
+          "R": "inf",
+          "S": 1962.5,
+          "T": "inf",
+          "U": "inf",
+          "V": "inf"
+        },
+        "parent_table": {
+          "A": null,
+          "B": "A",
+          "C": "B",
+          "D": null,
+          "E": null,
+          "F": "O",
+          "G": null,
+          "H": null,
+          "I": "A",
+          "J": null,
+          "K": null,
+          "L": "N",
+          "M": "O",
+          "N": "B",
+          "O": "N",
+          "P": null,
+          "Q": null,
+          "R": null,
+          "S": "I",
+          "T": null,
+          "U": null,
+          "V": null
+        }
+      }
+    },
+    {
+      "step": 31,
+      "event_type": "RELAX_EDGE",
+      "mutations": {
+        "current_node": "I",
+        "evaluated_edge": [
+          "I",
+          "J"
+        ],
+        "edge_weight": 1334.5,
+        "old_dist": "inf",
+        "new_dist": 2119.5,
+        "priority_queue": [
+          [
+            1055.5,
+            "F"
+          ],
+          [
+            1078.0,
+            "L"
+          ],
+          [
+            2119.5,
+            "J"
+          ],
+          [
+            1145.5,
+            "M"
+          ],
+          [
+            1962.5,
+            "S"
+          ],
+          [
+            100447.0,
+            "C"
+          ]
+        ],
+        "distance_table": {
+          "A": 0,
+          "B": 448.0,
+          "C": 100447.0,
+          "D": "inf",
+          "E": "inf",
+          "F": 1055.5,
+          "G": "inf",
+          "H": "inf",
+          "I": 785.0,
+          "J": 2119.5,
+          "K": "inf",
+          "L": 1078.0,
+          "M": 1145.5,
+          "N": 673.0,
+          "O": 755.5,
+          "P": "inf",
+          "Q": "inf",
+          "R": "inf",
+          "S": 1962.5,
+          "T": "inf",
+          "U": "inf",
+          "V": "inf"
+        },
+        "parent_table": {
+          "A": null,
+          "B": "A",
+          "C": "B",
+          "D": null,
+          "E": null,
+          "F": "O",
+          "G": null,
+          "H": null,
+          "I": "A",
+          "J": "I",
+          "K": null,
+          "L": "N",
+          "M": "O",
+          "N": "B",
+          "O": "N",
+          "P": null,
+          "Q": null,
+          "R": null,
+          "S": "I",
+          "T": null,
+          "U": null,
+          "V": null
+        }
+      }
+    },
+    {
+      "step": 32,
+      "event_type": "RELAX_EDGE",
+      "mutations": {
+        "current_node": "F",
+        "evaluated_edge": [
+          "F",
+          "P"
+        ],
+        "edge_weight": 76.16,
+        "old_dist": "inf",
+        "new_dist": 1131.66,
+        "priority_queue": [
+          [
+            1078.0,
+            "L"
+          ],
+          [
+            1145.5,
+            "M"
+          ],
+          [
+            1131.66,
+            "P"
+          ],
+          [
+            100447.0,
+            "C"
+          ],
+          [
+            1962.5,
+            "S"
+          ],
+          [
+            2119.5,
+            "J"
+          ]
+        ],
+        "distance_table": {
+          "A": 0,
+          "B": 448.0,
+          "C": 100447.0,
+          "D": "inf",
+          "E": "inf",
+          "F": 1055.5,
+          "G": "inf",
+          "H": "inf",
+          "I": 785.0,
+          "J": 2119.5,
+          "K": "inf",
+          "L": 1078.0,
+          "M": 1145.5,
+          "N": 673.0,
+          "O": 755.5,
+          "P": 1131.66,
+          "Q": "inf",
+          "R": "inf",
+          "S": 1962.5,
+          "T": "inf",
+          "U": "inf",
+          "V": "inf"
+        },
+        "parent_table": {
+          "A": null,
+          "B": "A",
+          "C": "B",
+          "D": null,
+          "E": null,
+          "F": "O",
+          "G": null,
+          "H": null,
+          "I": "A",
+          "J": "I",
+          "K": null,
+          "L": "N",
+          "M": "O",
+          "N": "B",
+          "O": "N",
+          "P": "F",
+          "Q": null,
+          "R": null,
+          "S": "I",
+          "T": null,
+          "U": null,
+          "V": null
+        }
+      }
+    },
+    {
+      "step": 33,
+      "event_type": "RELAX_EDGE",
+      "mutations": {
+        "current_node": "P",
+        "evaluated_edge": [
+          "P",
+          "G"
+        ],
+        "edge_weight": 224.0,
+        "old_dist": "inf",
+        "new_dist": 1355.66,
+        "priority_queue": [
+          [
+            1145.5,
+            "M"
+          ],
+          [
+            1355.66,
+            "G"
+          ],
+          [
+            2119.5,
+            "J"
+          ],
+          [
+            100447.0,
+            "C"
+          ],
+          [
+            1962.5,
+            "S"
+          ]
+        ],
+        "distance_table": {
+          "A": 0,
+          "B": 448.0,
+          "C": 100447.0,
+          "D": "inf",
+          "E": "inf",
+          "F": 1055.5,
+          "G": 1355.66,
+          "H": "inf",
+          "I": 785.0,
+          "J": 2119.5,
+          "K": "inf",
+          "L": 1078.0,
+          "M": 1145.5,
+          "N": 673.0,
+          "O": 755.5,
+          "P": 1131.66,
+          "Q": "inf",
+          "R": "inf",
+          "S": 1962.5,
+          "T": "inf",
+          "U": "inf",
+          "V": "inf"
+        },
+        "parent_table": {
+          "A": null,
+          "B": "A",
+          "C": "B",
+          "D": null,
+          "E": null,
+          "F": "O",
+          "G": "P",
+          "H": null,
+          "I": "A",
+          "J": "I",
+          "K": null,
+          "L": "N",
+          "M": "O",
+          "N": "B",
+          "O": "N",
+          "P": "F",
+          "Q": null,
+          "R": null,
+          "S": "I",
+          "T": null,
+          "U": null,
+          "V": null
+        }
+      }
+    },
+    {
+      "step": 34,
+      "event_type": "RELAX_EDGE",
+      "mutations": {
+        "current_node": "G",
+        "evaluated_edge": [
+          "G",
+          "Q"
+        ],
+        "edge_weight": 268.8,
+        "old_dist": "inf",
+        "new_dist": 1624.46,
+        "priority_queue": [
+          [
+            1624.46,
+            "Q"
+          ],
+          [
+            1962.5,
+            "S"
+          ],
+          [
+            2119.5,
+            "J"
+          ],
+          [
+            100447.0,
+            "C"
+          ]
+        ],
+        "distance_table": {
+          "A": 0,
+          "B": 448.0,
+          "C": 100447.0,
+          "D": "inf",
+          "E": "inf",
+          "F": 1055.5,
+          "G": 1355.66,
+          "H": "inf",
+          "I": 785.0,
+          "J": 2119.5,
+          "K": "inf",
+          "L": 1078.0,
+          "M": 1145.5,
+          "N": 673.0,
+          "O": 755.5,
+          "P": 1131.66,
+          "Q": 1624.46,
+          "R": "inf",
+          "S": 1962.5,
+          "T": "inf",
+          "U": "inf",
+          "V": "inf"
+        },
+        "parent_table": {
+          "A": null,
+          "B": "A",
+          "C": "B",
+          "D": null,
+          "E": null,
+          "F": "O",
+          "G": "P",
+          "H": null,
+          "I": "A",
+          "J": "I",
+          "K": null,
+          "L": "N",
+          "M": "O",
+          "N": "B",
+          "O": "N",
+          "P": "F",
+          "Q": "G",
+          "R": null,
+          "S": "I",
+          "T": null,
+          "U": null,
+          "V": null
+        }
+      }
+    },
+    {
+      "step": 35,
+      "event_type": "RELAX_EDGE",
+      "mutations": {
+        "current_node": "G",
+        "evaluated_edge": [
+          "G",
+          "R"
+        ],
+        "edge_weight": 672.0,
+        "old_dist": "inf",
+        "new_dist": 2027.66,
+        "priority_queue": [
+          [
+            1624.46,
+            "Q"
+          ],
+          [
+            1962.5,
+            "S"
+          ],
+          [
+            2119.5,
+            "J"
+          ],
+          [
+            100447.0,
+            "C"
+          ],
+          [
+            2027.66,
+            "R"
+          ]
+        ],
+        "distance_table": {
+          "A": 0,
+          "B": 448.0,
+          "C": 100447.0,
+          "D": "inf",
+          "E": "inf",
+          "F": 1055.5,
+          "G": 1355.66,
+          "H": "inf",
+          "I": 785.0,
+          "J": 2119.5,
+          "K": "inf",
+          "L": 1078.0,
+          "M": 1145.5,
+          "N": 673.0,
+          "O": 755.5,
+          "P": 1131.66,
+          "Q": 1624.46,
+          "R": 2027.66,
+          "S": 1962.5,
+          "T": "inf",
+          "U": "inf",
+          "V": "inf"
+        },
+        "parent_table": {
+          "A": null,
+          "B": "A",
+          "C": "B",
+          "D": null,
+          "E": null,
+          "F": "O",
+          "G": "P",
+          "H": null,
+          "I": "A",
+          "J": "I",
+          "K": null,
+          "L": "N",
+          "M": "O",
+          "N": "B",
+          "O": "N",
+          "P": "F",
+          "Q": "G",
+          "R": "G",
+          "S": "I",
+          "T": null,
+          "U": null,
+          "V": null
+        }
+      }
+    },
+    {
+      "step": 36,
+      "event_type": "RELAX_EDGE",
+      "mutations": {
+        "current_node": "Q",
+        "evaluated_edge": [
+          "Q",
+          "H"
+        ],
+        "edge_weight": 201.6,
+        "old_dist": "inf",
+        "new_dist": 1826.06,
+        "priority_queue": [
+          [
+            1826.06,
+            "H"
+          ],
+          [
+            1962.5,
+            "S"
+          ],
+          [
+            2119.5,
+            "J"
+          ],
+          [
+            100447.0,
+            "C"
+          ],
+          [
+            2027.66,
+            "R"
+          ]
+        ],
+        "distance_table": {
+          "A": 0,
+          "B": 448.0,
+          "C": 100447.0,
+          "D": "inf",
+          "E": "inf",
+          "F": 1055.5,
+          "G": 1355.66,
+          "H": 1826.06,
+          "I": 785.0,
+          "J": 2119.5,
+          "K": "inf",
+          "L": 1078.0,
+          "M": 1145.5,
+          "N": 673.0,
+          "O": 755.5,
+          "P": 1131.66,
+          "Q": 1624.46,
+          "R": 2027.66,
+          "S": 1962.5,
+          "T": "inf",
+          "U": "inf",
+          "V": "inf"
+        },
+        "parent_table": {
+          "A": null,
+          "B": "A",
+          "C": "B",
+          "D": null,
+          "E": null,
+          "F": "O",
+          "G": "P",
+          "H": "Q",
+          "I": "A",
+          "J": "I",
+          "K": null,
+          "L": "N",
+          "M": "O",
+          "N": "B",
+          "O": "N",
+          "P": "F",
+          "Q": "G",
+          "R": "G",
+          "S": "I",
+          "T": null,
+          "U": null,
+          "V": null
+        }
+      }
+    },
+    {
+      "step": 37,
+      "event_type": "RELAX_EDGE",
+      "mutations": {
+        "current_node": "H",
+        "evaluated_edge": [
+          "H",
+          "C"
+        ],
+        "edge_weight": 190.4,
+        "old_dist": 100447.0,
+        "new_dist": 2016.46,
+        "priority_queue": [
+          [
+            1962.5,
+            "S"
+          ],
+          [
+            2016.46,
+            "C"
+          ],
+          [
+            2119.5,
+            "J"
+          ],
+          [
+            100447.0,
+            "C"
+          ],
+          [
+            2027.66,
+            "R"
+          ]
+        ],
+        "distance_table": {
+          "A": 0,
+          "B": 448.0,
+          "C": 2016.46,
+          "D": "inf",
+          "E": "inf",
+          "F": 1055.5,
+          "G": 1355.66,
+          "H": 1826.06,
+          "I": 785.0,
+          "J": 2119.5,
+          "K": "inf",
+          "L": 1078.0,
+          "M": 1145.5,
+          "N": 673.0,
+          "O": 755.5,
+          "P": 1131.66,
+          "Q": 1624.46,
+          "R": 2027.66,
+          "S": 1962.5,
+          "T": "inf",
+          "U": "inf",
+          "V": "inf"
+        },
+        "parent_table": {
+          "A": null,
+          "B": "A",
+          "C": "H",
+          "D": null,
+          "E": null,
+          "F": "O",
+          "G": "P",
+          "H": "Q",
+          "I": "A",
+          "J": "I",
+          "K": null,
+          "L": "N",
+          "M": "O",
+          "N": "B",
+          "O": "N",
+          "P": "F",
+          "Q": "G",
+          "R": "G",
+          "S": "I",
+          "T": null,
+          "U": null,
+          "V": null
+        }
+      }
+    },
+    {
+      "step": 38,
+      "event_type": "RELAX_EDGE",
+      "mutations": {
+        "current_node": "H",
+        "evaluated_edge": [
+          "H",
+          "D"
+        ],
+        "edge_weight": 780.0,
+        "old_dist": "inf",
+        "new_dist": 2606.06,
+        "priority_queue": [
+          [
+            1962.5,
+            "S"
+          ],
+          [
+            2016.46,
+            "C"
+          ],
+          [
+            2119.5,
+            "J"
+          ],
+          [
+            100447.0,
+            "C"
+          ],
+          [
+            2027.66,
+            "R"
+          ],
+          [
+            2606.06,
+            "D"
+          ]
+        ],
+        "distance_table": {
+          "A": 0,
+          "B": 448.0,
+          "C": 2016.46,
+          "D": 2606.06,
+          "E": "inf",
+          "F": 1055.5,
+          "G": 1355.66,
+          "H": 1826.06,
+          "I": 785.0,
+          "J": 2119.5,
+          "K": "inf",
+          "L": 1078.0,
+          "M": 1145.5,
+          "N": 673.0,
+          "O": 755.5,
+          "P": 1131.66,
+          "Q": 1624.46,
+          "R": 2027.66,
+          "S": 1962.5,
+          "T": "inf",
+          "U": "inf",
+          "V": "inf"
+        },
+        "parent_table": {
+          "A": null,
+          "B": "A",
+          "C": "H",
+          "D": "H",
+          "E": null,
+          "F": "O",
+          "G": "P",
+          "H": "Q",
+          "I": "A",
+          "J": "I",
+          "K": null,
+          "L": "N",
+          "M": "O",
+          "N": "B",
+          "O": "N",
+          "P": "F",
+          "Q": "G",
+          "R": "G",
+          "S": "I",
+          "T": null,
+          "U": null,
+          "V": null
+        }
+      }
+    },
+    {
+      "step": 39,
+      "event_type": "RELAX_EDGE",
+      "mutations": {
+        "current_node": "S",
+        "evaluated_edge": [
+          "S",
+          "T"
+        ],
+        "edge_weight": 188.4,
+        "old_dist": "inf",
+        "new_dist": 2150.9,
+        "priority_queue": [
+          [
+            2016.46,
+            "C"
+          ],
+          [
+            2027.66,
+            "R"
+          ],
+          [
+            2119.5,
+            "J"
+          ],
+          [
+            100447.0,
+            "C"
+          ],
+          [
+            2606.06,
+            "D"
+          ],
+          [
+            2150.9,
+            "T"
+          ]
+        ],
+        "distance_table": {
+          "A": 0,
+          "B": 448.0,
+          "C": 2016.46,
+          "D": 2606.06,
+          "E": "inf",
+          "F": 1055.5,
+          "G": 1355.66,
+          "H": 1826.06,
+          "I": 785.0,
+          "J": 2119.5,
+          "K": "inf",
+          "L": 1078.0,
+          "M": 1145.5,
+          "N": 673.0,
+          "O": 755.5,
+          "P": 1131.66,
+          "Q": 1624.46,
+          "R": 2027.66,
+          "S": 1962.5,
+          "T": 2150.9,
+          "U": "inf",
+          "V": "inf"
+        },
+        "parent_table": {
+          "A": null,
+          "B": "A",
+          "C": "H",
+          "D": "H",
+          "E": null,
+          "F": "O",
+          "G": "P",
+          "H": "Q",
+          "I": "A",
+          "J": "I",
+          "K": null,
+          "L": "N",
+          "M": "O",
+          "N": "B",
+          "O": "N",
+          "P": "F",
+          "Q": "G",
+          "R": "G",
+          "S": "I",
+          "T": "S",
+          "U": null,
+          "V": null
+        }
+      }
+    },
+    {
+      "step": 40,
+      "event_type": "RELAX_EDGE",
+      "mutations": {
+        "current_node": "C",
+        "evaluated_edge": [
+          "C",
+          "D"
+        ],
+        "edge_weight": 212.8,
+        "old_dist": 2606.06,
+        "new_dist": 2229.26,
+        "priority_queue": [
+          [
+            2027.66,
+            "R"
+          ],
+          [
+            2150.9,
+            "T"
+          ],
+          [
+            2119.5,
+            "J"
+          ],
+          [
+            100447.0,
+            "C"
+          ],
+          [
+            2606.06,
+            "D"
+          ],
+          [
+            2229.26,
+            "D"
+          ]
+        ],
+        "distance_table": {
+          "A": 0,
+          "B": 448.0,
+          "C": 2016.46,
+          "D": 2229.26,
+          "E": "inf",
+          "F": 1055.5,
+          "G": 1355.66,
+          "H": 1826.06,
+          "I": 785.0,
+          "J": 2119.5,
+          "K": "inf",
+          "L": 1078.0,
+          "M": 1145.5,
+          "N": 673.0,
+          "O": 755.5,
+          "P": 1131.66,
+          "Q": 1624.46,
+          "R": 2027.66,
+          "S": 1962.5,
+          "T": 2150.9,
+          "U": "inf",
+          "V": "inf"
+        },
+        "parent_table": {
+          "A": null,
+          "B": "A",
+          "C": "H",
+          "D": "C",
+          "E": null,
+          "F": "O",
+          "G": "P",
+          "H": "Q",
+          "I": "A",
+          "J": "I",
+          "K": null,
+          "L": "N",
+          "M": "O",
+          "N": "B",
+          "O": "N",
+          "P": "F",
+          "Q": "G",
+          "R": "G",
+          "S": "I",
+          "T": "S",
+          "U": null,
+          "V": null
+        }
+      }
+    },
+    {
+      "step": 41,
+      "event_type": "RELAX_EDGE",
+      "mutations": {
+        "current_node": "R",
+        "evaluated_edge": [
+          "R",
+          "E"
+        ],
+        "edge_weight": 302.4,
+        "old_dist": "inf",
+        "new_dist": 2330.06,
+        "priority_queue": [
+          [
+            2119.5,
+            "J"
+          ],
+          [
+            2150.9,
+            "T"
+          ],
+          [
+            2229.26,
+            "D"
+          ],
+          [
+            100447.0,
+            "C"
+          ],
+          [
+            2606.06,
+            "D"
+          ],
+          [
+            2330.06,
+            "E"
+          ]
+        ],
+        "distance_table": {
+          "A": 0,
+          "B": 448.0,
+          "C": 2016.46,
+          "D": 2229.26,
+          "E": 2330.06,
+          "F": 1055.5,
+          "G": 1355.66,
+          "H": 1826.06,
+          "I": 785.0,
+          "J": 2119.5,
+          "K": "inf",
+          "L": 1078.0,
+          "M": 1145.5,
+          "N": 673.0,
+          "O": 755.5,
+          "P": 1131.66,
+          "Q": 1624.46,
+          "R": 2027.66,
+          "S": 1962.5,
+          "T": 2150.9,
+          "U": "inf",
+          "V": "inf"
+        },
+        "parent_table": {
+          "A": null,
+          "B": "A",
+          "C": "H",
+          "D": "C",
+          "E": "R",
+          "F": "O",
+          "G": "P",
+          "H": "Q",
+          "I": "A",
+          "J": "I",
+          "K": null,
+          "L": "N",
+          "M": "O",
+          "N": "B",
+          "O": "N",
+          "P": "F",
+          "Q": "G",
+          "R": "G",
+          "S": "I",
+          "T": "S",
+          "U": null,
+          "V": null
+        }
+      }
+    },
+    {
+      "step": 42,
+      "event_type": "RELAX_EDGE",
+      "mutations": {
+        "current_node": "J",
+        "evaluated_edge": [
+          "J",
+          "U"
+        ],
+        "edge_weight": 376.8,
+        "old_dist": "inf",
+        "new_dist": 2496.3,
+        "priority_queue": [
+          [
+            2150.9,
+            "T"
+          ],
+          [
+            2330.06,
+            "E"
+          ],
+          [
+            2229.26,
+            "D"
+          ],
+          [
+            100447.0,
+            "C"
+          ],
+          [
+            2606.06,
+            "D"
+          ],
+          [
+            2496.3,
+            "U"
+          ]
+        ],
+        "distance_table": {
+          "A": 0,
+          "B": 448.0,
+          "C": 2016.46,
+          "D": 2229.26,
+          "E": 2330.06,
+          "F": 1055.5,
+          "G": 1355.66,
+          "H": 1826.06,
+          "I": 785.0,
+          "J": 2119.5,
+          "K": "inf",
+          "L": 1078.0,
+          "M": 1145.5,
+          "N": 673.0,
+          "O": 755.5,
+          "P": 1131.66,
+          "Q": 1624.46,
+          "R": 2027.66,
+          "S": 1962.5,
+          "T": 2150.9,
+          "U": 2496.3,
+          "V": "inf"
+        },
+        "parent_table": {
+          "A": null,
+          "B": "A",
+          "C": "H",
+          "D": "C",
+          "E": "R",
+          "F": "O",
+          "G": "P",
+          "H": "Q",
+          "I": "A",
+          "J": "I",
+          "K": null,
+          "L": "N",
+          "M": "O",
+          "N": "B",
+          "O": "N",
+          "P": "F",
+          "Q": "G",
+          "R": "G",
+          "S": "I",
+          "T": "S",
+          "U": "J",
+          "V": null
+        }
+      }
+    },
+    {
+      "step": 43,
+      "event_type": "PATH_FOUND",
+      "mutations": {
+        "target_node": "E",
+        "active_path": [
+          "A",
+          "B",
+          "N",
+          "O",
+          "F",
+          "P",
+          "G",
+          "R",
+          "E"
+        ],
+        "total_cost": 2330.06,
+        "distance_table": {
+          "A": 0,
+          "B": 448.0,
+          "C": 2016.46,
+          "D": 2229.26,
+          "E": 2330.06,
+          "F": 1055.5,
+          "G": 1355.66,
+          "H": 1826.06,
+          "I": 785.0,
+          "J": 2119.5,
+          "K": "inf",
+          "L": 1078.0,
+          "M": 1145.5,
+          "N": 673.0,
+          "O": 755.5,
+          "P": 1131.66,
+          "Q": 1624.46,
+          "R": 2027.66,
+          "S": 1962.5,
+          "T": 2150.9,
+          "U": 2496.3,
+          "V": "inf"
+        }
+      }
+    }
+  ]
+}
