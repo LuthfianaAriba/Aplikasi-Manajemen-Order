@@ -1,0 +1,572 @@
+case_id: case_03_pohon_tumbang_regol
+title: Pohon Tumbang Jl. Pasirluyu Selatan (Alun-alun Regol), Bandung
+description: 'Kompas 4/3/2026: dua pohon tumbang menutup Jl. Pasirluyu Selatan sekitar pukul 14.00 WIB. Bobot edge = jarak (m) x faktor kepadatan lalu lintas, faktor = waktu tempuh jam sibuk / waktu tempuh
+  lancar (Google Maps). Faktor 1,12 koridor utama dan 1,57 koridor timur dari data Google Maps; 1,12 jalur barat non-gang adalah asumsi (pendekatan koridor utama); 1,5 gang masih angka sementara (menunggu
+  data regulasi lebar jalan). Lihat kolom sumber_faktor. ID node pakai huruf; HARUS diberi tanda kutip di YAML (mis. ''N'') karena N/Y dibaca sebagai boolean.'
+nodes:
+- id: A
+  label: Start - Warung Pak Iyus
+  pos:
+  - 27.7
+  - -53.1
+  pixel:
+  - 277
+  - 531
+- id: B
+  label: Pasirluyu Selatan (selatan)
+  pos:
+  - 27.0
+  - -39.3
+  pixel:
+  - 270
+  - 393
+- id: C
+  label: Pasirluyu Selatan (utara)
+  pos:
+  - 26.7
+  - -32.4
+  pixel:
+  - 267
+  - 324
+- id: D
+  label: Pasir Luyu Hilir
+  pos:
+  - 27.4
+  - -20.0
+  pixel:
+  - 274
+  - 200
+- id: E
+  label: Goal - ARASSO/BKR
+  pos:
+  - 18.5
+  - -7.0
+  pixel:
+  - 185
+  - 70
+- id: F
+  label: Pasirluyu Timur
+  pos:
+  - 8.3
+  - -38.3
+  pixel:
+  - 83
+  - 383
+- id: G
+  label: Pasir Salam
+  pos:
+  - 8.0
+  - -30.0
+  pixel:
+  - 80
+  - 300
+- id: H
+  label: Pasir Salam
+  pos:
+  - 21.8
+  - -30.7
+  pixel:
+  - 218
+  - 307
+- id: I
+  label: Jl. Nasional III
+  pos:
+  - 46.4
+  - -54.3
+  pixel:
+  - 464
+  - 543
+- id: J
+  label: persimpangan
+  pos:
+  - 54.1
+  - -24.3
+  pixel:
+  - 541
+  - 243
+- id: K
+  label: persimpangan
+  pos:
+  - 33.5
+  - -2.4
+  pixel:
+  - 335
+  - 24
+- id: L
+  label: Kembar Mas
+  pos:
+  - 19.8
+  - -49.0
+  pixel:
+  - 198
+  - 490
+- id: M
+  label: Kembar Mas
+  pos:
+  - 17.0
+  - -48.7
+  pixel:
+  - 170
+  - 487
+- id: N
+  label: Kembar Mas
+  pos:
+  - 19.6
+  - -39.1
+  pixel:
+  - 196
+  - 391
+- id: O
+  label: Kembar Mas
+  pos:
+  - 17.1
+  - -39.1
+  pixel:
+  - 171
+  - 391
+- id: P
+  label: Pasirluyu Timur
+  pos:
+  - 8.0
+  - -35.9
+  pixel:
+  - 80
+  - 359
+- id: Q
+  label: Pasir Salam
+  pos:
+  - 14.7
+  - -30.6
+  pixel:
+  - 147
+  - 306
+- id: R
+  label: Jl. BKR
+  pos:
+  - 7.8
+  - -6.5
+  pixel:
+  - 78
+  - 65
+- id: S
+  label: persimpangan
+  pos:
+  - 35.1
+  - -32.2
+  pixel:
+  - 351
+  - 322
+- id: T
+  label: persimpangan
+  pos:
+  - 36.1
+  - -27.7
+  pixel:
+  - 361
+  - 277
+- id: U
+  label: persimpangan
+  pos:
+  - 47.4
+  - -17.5
+  pixel:
+  - 474
+  - 175
+- id: V
+  label: persimpangan
+  pos:
+  - 39.5
+  - -9.0
+  pixel:
+  - 395
+  - 90
+edges:
+- from: A
+  to: B
+  weight: 448.0
+  jarak_m: 400
+  faktor_kepadatan: 1.12
+  capacity: 10.0
+  sumber_faktor: data_gmaps_koridor_utama
+- from: B
+  to: A
+  weight: 448.0
+  jarak_m: 400
+  faktor_kepadatan: 1.12
+  capacity: 10.0
+  sumber_faktor: data_gmaps_koridor_utama
+- from: B
+  to: C
+  weight: 212.8
+  jarak_m: 190
+  faktor_kepadatan: 1.12
+  capacity: 10.0
+  sumber_faktor: data_gmaps_koridor_utama
+- from: C
+  to: B
+  weight: 212.8
+  jarak_m: 190
+  faktor_kepadatan: 1.12
+  capacity: 10.0
+  sumber_faktor: data_gmaps_koridor_utama
+- from: C
+  to: D
+  weight: 212.8
+  jarak_m: 190
+  faktor_kepadatan: 1.12
+  capacity: 10.0
+  sumber_faktor: data_gmaps_koridor_utama
+- from: D
+  to: C
+  weight: 212.8
+  jarak_m: 190
+  faktor_kepadatan: 1.12
+  capacity: 10.0
+  sumber_faktor: data_gmaps_koridor_utama
+- from: D
+  to: E
+  weight: 728.0
+  jarak_m: 650
+  faktor_kepadatan: 1.12
+  capacity: 10.0
+  sumber_faktor: data_gmaps_koridor_utama
+- from: E
+  to: D
+  weight: 728.0
+  jarak_m: 650
+  faktor_kepadatan: 1.12
+  capacity: 10.0
+  sumber_faktor: data_gmaps_koridor_utama
+- from: B
+  to: N
+  weight: 225.0
+  jarak_m: 150
+  faktor_kepadatan: 1.5
+  capacity: 10.0
+  sumber_faktor: asumsi_sementara_gang
+- from: N
+  to: B
+  weight: 225.0
+  jarak_m: 150
+  faktor_kepadatan: 1.5
+  capacity: 10.0
+  sumber_faktor: asumsi_sementara_gang
+- from: N
+  to: O
+  weight: 82.5
+  jarak_m: 55
+  faktor_kepadatan: 1.5
+  capacity: 10.0
+  sumber_faktor: asumsi_sementara_gang
+- from: O
+  to: N
+  weight: 82.5
+  jarak_m: 55
+  faktor_kepadatan: 1.5
+  capacity: 10.0
+  sumber_faktor: asumsi_sementara_gang
+- from: O
+  to: F
+  weight: 300.0
+  jarak_m: 200
+  faktor_kepadatan: 1.5
+  capacity: 10.0
+  sumber_faktor: asumsi_sementara_gang
+- from: F
+  to: O
+  weight: 300.0
+  jarak_m: 200
+  faktor_kepadatan: 1.5
+  capacity: 10.0
+  sumber_faktor: asumsi_sementara_gang
+- from: F
+  to: P
+  weight: 76.16
+  jarak_m: 68
+  faktor_kepadatan: 1.12
+  capacity: 10.0
+  sumber_faktor: asumsi_pendekatan_koridor_utama
+- from: P
+  to: F
+  weight: 76.16
+  jarak_m: 68
+  faktor_kepadatan: 1.12
+  capacity: 10.0
+  sumber_faktor: asumsi_pendekatan_koridor_utama
+- from: P
+  to: G
+  weight: 224.0
+  jarak_m: 200
+  faktor_kepadatan: 1.12
+  capacity: 10.0
+  sumber_faktor: asumsi_pendekatan_koridor_utama
+- from: G
+  to: P
+  weight: 224.0
+  jarak_m: 200
+  faktor_kepadatan: 1.12
+  capacity: 10.0
+  sumber_faktor: asumsi_pendekatan_koridor_utama
+- from: G
+  to: Q
+  weight: 268.8
+  jarak_m: 240
+  faktor_kepadatan: 1.12
+  capacity: 10.0
+  sumber_faktor: asumsi_pendekatan_koridor_utama
+- from: Q
+  to: G
+  weight: 268.8
+  jarak_m: 240
+  faktor_kepadatan: 1.12
+  capacity: 10.0
+  sumber_faktor: asumsi_pendekatan_koridor_utama
+- from: Q
+  to: H
+  weight: 201.6
+  jarak_m: 180
+  faktor_kepadatan: 1.12
+  capacity: 10.0
+  sumber_faktor: asumsi_pendekatan_koridor_utama
+- from: H
+  to: Q
+  weight: 201.6
+  jarak_m: 180
+  faktor_kepadatan: 1.12
+  capacity: 10.0
+  sumber_faktor: asumsi_pendekatan_koridor_utama
+- from: H
+  to: C
+  weight: 190.4
+  jarak_m: 170
+  faktor_kepadatan: 1.12
+  capacity: 10.0
+  sumber_faktor: asumsi_pendekatan_koridor_utama
+- from: C
+  to: H
+  weight: 190.4
+  jarak_m: 170
+  faktor_kepadatan: 1.12
+  capacity: 10.0
+  sumber_faktor: asumsi_pendekatan_koridor_utama
+- from: H
+  to: D
+  weight: 780.0
+  jarak_m: 520
+  faktor_kepadatan: 1.5
+  capacity: 10.0
+  sumber_faktor: asumsi_sementara_gang
+- from: D
+  to: H
+  weight: 780.0
+  jarak_m: 520
+  faktor_kepadatan: 1.5
+  capacity: 10.0
+  sumber_faktor: asumsi_sementara_gang
+- from: G
+  to: R
+  weight: 672.0
+  jarak_m: 600
+  faktor_kepadatan: 1.12
+  capacity: 10.0
+  sumber_faktor: asumsi_pendekatan_koridor_utama
+- from: R
+  to: G
+  weight: 672.0
+  jarak_m: 600
+  faktor_kepadatan: 1.12
+  capacity: 10.0
+  sumber_faktor: asumsi_pendekatan_koridor_utama
+- from: R
+  to: E
+  weight: 302.4
+  jarak_m: 270
+  faktor_kepadatan: 1.12
+  capacity: 10.0
+  sumber_faktor: asumsi_pendekatan_koridor_utama
+- from: E
+  to: R
+  weight: 302.4
+  jarak_m: 270
+  faktor_kepadatan: 1.12
+  capacity: 10.0
+  sumber_faktor: asumsi_pendekatan_koridor_utama
+- from: N
+  to: L
+  weight: 405.0
+  jarak_m: 270
+  faktor_kepadatan: 1.5
+  capacity: 10.0
+  sumber_faktor: asumsi_sementara_gang
+- from: L
+  to: N
+  weight: 405.0
+  jarak_m: 270
+  faktor_kepadatan: 1.5
+  capacity: 10.0
+  sumber_faktor: asumsi_sementara_gang
+- from: O
+  to: M
+  weight: 390.0
+  jarak_m: 260
+  faktor_kepadatan: 1.5
+  capacity: 10.0
+  sumber_faktor: asumsi_sementara_gang
+- from: M
+  to: O
+  weight: 390.0
+  jarak_m: 260
+  faktor_kepadatan: 1.5
+  capacity: 10.0
+  sumber_faktor: asumsi_sementara_gang
+- from: M
+  to: L
+  weight: 82.5
+  jarak_m: 55
+  faktor_kepadatan: 1.5
+  capacity: 10.0
+  sumber_faktor: asumsi_sementara_gang
+- from: L
+  to: M
+  weight: 82.5
+  jarak_m: 55
+  faktor_kepadatan: 1.5
+  capacity: 10.0
+  sumber_faktor: asumsi_sementara_gang
+- from: A
+  to: I
+  weight: 785.0
+  jarak_m: 500
+  faktor_kepadatan: 1.57
+  capacity: 10.0
+  sumber_faktor: data_gmaps_koridor_timur
+- from: I
+  to: A
+  weight: 785.0
+  jarak_m: 500
+  faktor_kepadatan: 1.57
+  capacity: 10.0
+  sumber_faktor: data_gmaps_koridor_timur
+- from: I
+  to: S
+  weight: 1177.5
+  jarak_m: 750
+  faktor_kepadatan: 1.57
+  capacity: 10.0
+  sumber_faktor: data_gmaps_koridor_timur
+- from: S
+  to: I
+  weight: 1177.5
+  jarak_m: 750
+  faktor_kepadatan: 1.57
+  capacity: 10.0
+  sumber_faktor: data_gmaps_koridor_timur
+- from: S
+  to: T
+  weight: 188.4
+  jarak_m: 120
+  faktor_kepadatan: 1.57
+  capacity: 10.0
+  sumber_faktor: data_gmaps_koridor_timur
+- from: T
+  to: S
+  weight: 188.4
+  jarak_m: 120
+  faktor_kepadatan: 1.57
+  capacity: 10.0
+  sumber_faktor: data_gmaps_koridor_timur
+- from: T
+  to: U
+  weight: 706.5
+  jarak_m: 450
+  faktor_kepadatan: 1.57
+  capacity: 10.0
+  sumber_faktor: data_gmaps_koridor_timur
+- from: U
+  to: T
+  weight: 706.5
+  jarak_m: 450
+  faktor_kepadatan: 1.57
+  capacity: 10.0
+  sumber_faktor: data_gmaps_koridor_timur
+- from: U
+  to: V
+  weight: 471.0
+  jarak_m: 300
+  faktor_kepadatan: 1.57
+  capacity: 10.0
+  sumber_faktor: data_gmaps_koridor_timur
+- from: V
+  to: U
+  weight: 471.0
+  jarak_m: 300
+  faktor_kepadatan: 1.57
+  capacity: 10.0
+  sumber_faktor: data_gmaps_koridor_timur
+- from: V
+  to: K
+  weight: 376.8
+  jarak_m: 240
+  faktor_kepadatan: 1.57
+  capacity: 10.0
+  sumber_faktor: data_gmaps_koridor_timur
+- from: K
+  to: V
+  weight: 376.8
+  jarak_m: 240
+  faktor_kepadatan: 1.57
+  capacity: 10.0
+  sumber_faktor: data_gmaps_koridor_timur
+- from: K
+  to: E
+  weight: 549.5
+  jarak_m: 350
+  faktor_kepadatan: 1.57
+  capacity: 10.0
+  sumber_faktor: data_gmaps_koridor_timur
+- from: E
+  to: K
+  weight: 549.5
+  jarak_m: 350
+  faktor_kepadatan: 1.57
+  capacity: 10.0
+  sumber_faktor: data_gmaps_koridor_timur
+- from: I
+  to: J
+  weight: 1334.5
+  jarak_m: 850
+  faktor_kepadatan: 1.57
+  capacity: 10.0
+  sumber_faktor: data_gmaps_koridor_timur
+- from: J
+  to: I
+  weight: 1334.5
+  jarak_m: 850
+  faktor_kepadatan: 1.57
+  capacity: 10.0
+  sumber_faktor: data_gmaps_koridor_timur
+- from: J
+  to: U
+  weight: 376.8
+  jarak_m: 240
+  faktor_kepadatan: 1.57
+  capacity: 10.0
+  sumber_faktor: data_gmaps_koridor_timur
+- from: U
+  to: J
+  weight: 376.8
+  jarak_m: 240
+  faktor_kepadatan: 1.57
+  capacity: 10.0
+  sumber_faktor: data_gmaps_koridor_timur
+execution_plan:
+  start_node: A
+  goal_node: E
+  events:
+  - step: 1
+    type: DYNAMIC_EDGE_WEIGHT
+    target_edge:
+    - B
+    - C
+    new_weight: 99999.0
+    description: Pohon tumbang menutup ruas B-C (Jl. Pasirluyu Selatan, Alun-alun Regol).
