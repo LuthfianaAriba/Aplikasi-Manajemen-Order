@@ -1,6 +1,6 @@
 # Tubes Matdis - Kasus 3: Pohon Tumbang (Path Finding), Kelas D
 
-Proyek ini = starter kit dosen + tambahan dari kelompok. Yang ditambahkan:
+ Yang ditambahkan:
 
 | File | Isi |
 |---|---|
@@ -8,7 +8,6 @@ Proyek ini = starter kit dosen + tambahan dari kelompok. Yang ditambahkan:
 | `algorithms/pathfinding/dstar_lite.py` | Algoritma advance: **D\* Lite** (incremental repair), terdaftar sebagai `dstar_lite` |
 | `scripts/run_regol.py` | Pipeline: jalankan Dijkstra vs D\* Lite, cetak perbandingan (ekspansi simpul, waktu) |
 | `scripts/visualisasi.py` | Fungsi gambar graf murni (titik dan garis, tanpa peta): `LAYOUT`, `draw()` |
-| `docs/analisis_hasil.md` | Hasil benchmark dan analisis Dijkstra vs D\* Lite |
 | `tests/test_dstar_lite.py` | Tes: audit scaffolding, rute yang diharapkan, D\* Lite = Dijkstra di semua skenario pathfinding |
 | `tests/test_dijkstra.py`, `tests/test_scenario_loader.py` | Disesuaikan ke kasus Regol; bobot diperiksa terhadap YAML (jarak x faktor) dan networkx, tanpa angka tetap, jadi tidak patah saat bobot diperbarui |
 | `assets/peta_regol.png` | Peta latar (screenshot Google Maps), opsional, hanya dipakai oleh `--peta` |
@@ -24,8 +23,8 @@ python -m scripts.run_regol --show      # tampilkan gambar + tabel perbandingan
 python -m scripts.run_regol             # hanya simpan gambar ke folder output/
 python -m scripts.run_regol --peta      # + gambar graf di atas screenshot peta (output/*_peta.png)
 python -m scripts.run_regol --osm       # + gambar graf di atas peta OpenStreetMap asli (output/*_osm.png), lihat bagian di bawah
-python -m scripts.run_simulation cases/scenarios/case_03_pohon_tumbang_regol.yaml            # runner bawaan dosen (Dijkstra)
-python -m scripts.run_simulation cases/scenarios/case_03_pohon_tumbang_regol.yaml -a dstar_lite   # runner bawaan dosen (D* Lite)
+python -m scripts.run_simulation cases/scenarios/case_03_pohon_tumbang_regol.yaml            
+python -m scripts.run_simulation cases/scenarios/case_03_pohon_tumbang_regol.yaml -a dstar_lite   
 python -m scripts.run_benchmark cases/scenarios/case_03_pohon_tumbang_regol.yaml -a dstar_lite
 pytest
 ```
