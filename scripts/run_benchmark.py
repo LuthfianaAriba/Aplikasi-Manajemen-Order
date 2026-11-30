@@ -65,20 +65,23 @@ def main(argv: Optional[List[str]] = None) -> None:
                 "case": result.metadata.get("case_id", yaml_path.stem),
                 "algorithm": result.algorithm_name,
                 "steps": solver.step_count,
+                "expansions": getattr(solver, "expansions", None),
                 "initial_ms": result.initial_elapsed_ms,
                 "reroute_ms": sum(r.elapsed_ms for r in result.reroutes),
             }
         )
 
     print("\n------------------------- BENCHMARK RESULTS -------------------------")
-    print(f" {'Case':<30} {'Algorithm':<18} {'Steps':>6} {'Init (ms)':>12} {'Reroute (ms)':>14}")
-    print(" " + "-" * 83)
+    print(f" {'Case':<30} {'Algorithm':<18} {'Steps':>6} {'Expansions':>11} {'Init (ms)':>12} {'Reroute (ms)':>14}")
+    print(" " + "-" * 95)
     for row in rows:
         print(
             f" {row['case']:<30} {row['algorithm']:<18} {row['steps']:>6} "
+            f"{('-' if row['expansions'] is None else row['expansions']):>11} "
             f"{row['initial_ms']:>12.4f} {row['reroute_ms']:>14.4f}"
         )
-    print(" " + "-" * 83)
+    print(" " + "-" * 95)
+    print(" Expansions = total simpul yang diproses (pencarian awal + semua perbaikan); sama satuannya untuk Dijkstra dan D* Lite.")
     print(f" Total scenario: {len(rows)}")
     print("----------------------------------------------------------------------")
 
