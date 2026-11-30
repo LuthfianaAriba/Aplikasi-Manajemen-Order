@@ -1,6 +1,6 @@
 # Tubes Matdis - Kasus 3: Pohon Tumbang (Path Finding), Kelas D
 
-Proyek ini = starter kit dosen + tambahan dari kelompok. Yang ditambahkan:
+ Yang ditambahkan:
 
 | File | Isi |
 |---|---|
@@ -24,8 +24,8 @@ python -m scripts.run_regol --show      # tampilkan gambar + tabel perbandingan
 python -m scripts.run_regol             # hanya simpan gambar ke folder output/
 python -m scripts.run_regol --peta      # + gambar graf di atas screenshot peta (output/*_peta.png)
 python -m scripts.run_regol --osm       # + gambar graf di atas peta OpenStreetMap asli (output/*_osm.png), lihat bagian di bawah
-python -m scripts.run_simulation cases/scenarios/case_03_pohon_tumbang_regol.yaml            # runner bawaan dosen (Dijkstra)
-python -m scripts.run_simulation cases/scenarios/case_03_pohon_tumbang_regol.yaml -a dstar_lite   # runner bawaan dosen (D* Lite)
+python -m scripts.run_simulation cases/scenarios/case_03_pohon_tumbang_regol.yaml            
+python -m scripts.run_simulation cases/scenarios/case_03_pohon_tumbang_regol.yaml -a dstar_lite   
 python -m scripts.run_benchmark cases/scenarios/case_03_pohon_tumbang_regol.yaml -a dstar_lite
 pytest
 ```
