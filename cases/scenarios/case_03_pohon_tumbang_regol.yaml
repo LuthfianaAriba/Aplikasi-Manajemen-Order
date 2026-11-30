@@ -1,6 +1,8 @@
 case_id: case_03_pohon_tumbang_regol
 title: Pohon Tumbang Jl. Pasirluyu Selatan (Alun-alun Regol), Bandung
-description: 'Kompas 4/3/2026: dua pohon tumbang menutup Jl. Pasirluyu Selatan sekitar pukul 14.00 WIB. Bobot edge = jarak (m) x faktor kepadatan. Faktor = nilai tengah perkiraan waktu tempuh Google Maps pukul 17.00 / pukul 22.00 (Senin 30 Nov 2026, motor, diakses 29 Nov 2026): koridor utama 6,5/6 = 1,08, koridor timur 15/8,5 = 1,76. Jalur barat non-gang 1,08 asumsi (mengikuti koridor utama); gang 1,5 asumsi. Lihat kolom sumber_faktor. ID node pakai huruf; HARUS diberi tanda kutip di YAML (mis. ''N'') karena N/Y dibaca sebagai boolean.'
+description: 'Kompas 4/3/2026: dua pohon tumbang menutup Jl. Pasirluyu Selatan sekitar pukul 14.00 WIB. Bobot edge = jarak (m) x faktor kepadatan lalu lintas, faktor = waktu tempuh jam sibuk / waktu tempuh
+  lancar (Google Maps). Faktor 1,12 koridor utama dan 1,57 koridor timur dari data Google Maps; 1,12 jalur barat non-gang adalah asumsi (pendekatan koridor utama); 1,5 gang masih angka sementara (menunggu
+  data regulasi lebar jalan). Lihat kolom sumber_faktor. ID node pakai huruf; HARUS diberi tanda kutip di YAML (mis. ''N'') karena N/Y dibaca sebagai boolean.'
 nodes:
 - id: A
   label: Start - Warung Pak Iyus
@@ -181,58 +183,58 @@ nodes:
 edges:
 - from: A
   to: B
-  weight: 432.0
+  weight: 448.0
   jarak_m: 400
-  faktor_kepadatan: 1.08
+  faktor_kepadatan: 1.12
   capacity: 10.0
   sumber_faktor: data_gmaps_koridor_utama
 - from: B
   to: A
-  weight: 432.0
+  weight: 448.0
   jarak_m: 400
-  faktor_kepadatan: 1.08
+  faktor_kepadatan: 1.12
   capacity: 10.0
   sumber_faktor: data_gmaps_koridor_utama
 - from: B
   to: C
-  weight: 205.2
+  weight: 212.8
   jarak_m: 190
-  faktor_kepadatan: 1.08
+  faktor_kepadatan: 1.12
   capacity: 10.0
   sumber_faktor: data_gmaps_koridor_utama
 - from: C
   to: B
-  weight: 205.2
+  weight: 212.8
   jarak_m: 190
-  faktor_kepadatan: 1.08
+  faktor_kepadatan: 1.12
   capacity: 10.0
   sumber_faktor: data_gmaps_koridor_utama
 - from: C
   to: D
-  weight: 205.2
+  weight: 212.8
   jarak_m: 190
-  faktor_kepadatan: 1.08
+  faktor_kepadatan: 1.12
   capacity: 10.0
   sumber_faktor: data_gmaps_koridor_utama
 - from: D
   to: C
-  weight: 205.2
+  weight: 212.8
   jarak_m: 190
-  faktor_kepadatan: 1.08
+  faktor_kepadatan: 1.12
   capacity: 10.0
   sumber_faktor: data_gmaps_koridor_utama
 - from: D
   to: E
-  weight: 702.0
+  weight: 728.0
   jarak_m: 650
-  faktor_kepadatan: 1.08
+  faktor_kepadatan: 1.12
   capacity: 10.0
   sumber_faktor: data_gmaps_koridor_utama
 - from: E
   to: D
-  weight: 702.0
+  weight: 728.0
   jarak_m: 650
-  faktor_kepadatan: 1.08
+  faktor_kepadatan: 1.12
   capacity: 10.0
   sumber_faktor: data_gmaps_koridor_utama
 - from: B
@@ -279,72 +281,72 @@ edges:
   sumber_faktor: asumsi_sementara_gang
 - from: F
   to: P
-  weight: 73.44
+  weight: 76.16
   jarak_m: 68
-  faktor_kepadatan: 1.08
+  faktor_kepadatan: 1.12
   capacity: 10.0
   sumber_faktor: asumsi_pendekatan_koridor_utama
 - from: P
   to: F
-  weight: 73.44
+  weight: 76.16
   jarak_m: 68
-  faktor_kepadatan: 1.08
+  faktor_kepadatan: 1.12
   capacity: 10.0
   sumber_faktor: asumsi_pendekatan_koridor_utama
 - from: P
   to: G
-  weight: 216.0
+  weight: 224.0
   jarak_m: 200
-  faktor_kepadatan: 1.08
+  faktor_kepadatan: 1.12
   capacity: 10.0
   sumber_faktor: asumsi_pendekatan_koridor_utama
 - from: G
   to: P
-  weight: 216.0
+  weight: 224.0
   jarak_m: 200
-  faktor_kepadatan: 1.08
+  faktor_kepadatan: 1.12
   capacity: 10.0
   sumber_faktor: asumsi_pendekatan_koridor_utama
 - from: G
   to: Q
-  weight: 259.2
+  weight: 268.8
   jarak_m: 240
-  faktor_kepadatan: 1.08
+  faktor_kepadatan: 1.12
   capacity: 10.0
   sumber_faktor: asumsi_pendekatan_koridor_utama
 - from: Q
   to: G
-  weight: 259.2
+  weight: 268.8
   jarak_m: 240
-  faktor_kepadatan: 1.08
+  faktor_kepadatan: 1.12
   capacity: 10.0
   sumber_faktor: asumsi_pendekatan_koridor_utama
 - from: Q
   to: H
-  weight: 194.4
+  weight: 201.6
   jarak_m: 180
-  faktor_kepadatan: 1.08
+  faktor_kepadatan: 1.12
   capacity: 10.0
   sumber_faktor: asumsi_pendekatan_koridor_utama
 - from: H
   to: Q
-  weight: 194.4
+  weight: 201.6
   jarak_m: 180
-  faktor_kepadatan: 1.08
+  faktor_kepadatan: 1.12
   capacity: 10.0
   sumber_faktor: asumsi_pendekatan_koridor_utama
 - from: H
   to: C
-  weight: 183.6
+  weight: 190.4
   jarak_m: 170
-  faktor_kepadatan: 1.08
+  faktor_kepadatan: 1.12
   capacity: 10.0
   sumber_faktor: asumsi_pendekatan_koridor_utama
 - from: C
   to: H
-  weight: 183.6
+  weight: 190.4
   jarak_m: 170
-  faktor_kepadatan: 1.08
+  faktor_kepadatan: 1.12
   capacity: 10.0
   sumber_faktor: asumsi_pendekatan_koridor_utama
 - from: H
@@ -363,30 +365,30 @@ edges:
   sumber_faktor: asumsi_sementara_gang
 - from: G
   to: R
-  weight: 648.0
+  weight: 672.0
   jarak_m: 600
-  faktor_kepadatan: 1.08
+  faktor_kepadatan: 1.12
   capacity: 10.0
   sumber_faktor: asumsi_pendekatan_koridor_utama
 - from: R
   to: G
-  weight: 648.0
+  weight: 672.0
   jarak_m: 600
-  faktor_kepadatan: 1.08
+  faktor_kepadatan: 1.12
   capacity: 10.0
   sumber_faktor: asumsi_pendekatan_koridor_utama
 - from: R
   to: E
-  weight: 291.6
+  weight: 302.4
   jarak_m: 270
-  faktor_kepadatan: 1.08
+  faktor_kepadatan: 1.12
   capacity: 10.0
   sumber_faktor: asumsi_pendekatan_koridor_utama
 - from: E
   to: R
-  weight: 291.6
+  weight: 302.4
   jarak_m: 270
-  faktor_kepadatan: 1.08
+  faktor_kepadatan: 1.12
   capacity: 10.0
   sumber_faktor: asumsi_pendekatan_koridor_utama
 - from: N
@@ -433,128 +435,128 @@ edges:
   sumber_faktor: asumsi_sementara_gang
 - from: A
   to: I
-  weight: 880.0
+  weight: 785.0
   jarak_m: 500
-  faktor_kepadatan: 1.76
+  faktor_kepadatan: 1.57
   capacity: 10.0
   sumber_faktor: data_gmaps_koridor_timur
 - from: I
   to: A
-  weight: 880.0
+  weight: 785.0
   jarak_m: 500
-  faktor_kepadatan: 1.76
+  faktor_kepadatan: 1.57
   capacity: 10.0
   sumber_faktor: data_gmaps_koridor_timur
 - from: I
   to: S
-  weight: 1320.0
+  weight: 1177.5
   jarak_m: 750
-  faktor_kepadatan: 1.76
+  faktor_kepadatan: 1.57
   capacity: 10.0
   sumber_faktor: data_gmaps_koridor_timur
 - from: S
   to: I
-  weight: 1320.0
+  weight: 1177.5
   jarak_m: 750
-  faktor_kepadatan: 1.76
+  faktor_kepadatan: 1.57
   capacity: 10.0
   sumber_faktor: data_gmaps_koridor_timur
 - from: S
   to: T
-  weight: 211.2
+  weight: 188.4
   jarak_m: 120
-  faktor_kepadatan: 1.76
+  faktor_kepadatan: 1.57
   capacity: 10.0
   sumber_faktor: data_gmaps_koridor_timur
 - from: T
   to: S
-  weight: 211.2
+  weight: 188.4
   jarak_m: 120
-  faktor_kepadatan: 1.76
+  faktor_kepadatan: 1.57
   capacity: 10.0
   sumber_faktor: data_gmaps_koridor_timur
 - from: T
   to: U
-  weight: 792.0
+  weight: 706.5
   jarak_m: 450
-  faktor_kepadatan: 1.76
+  faktor_kepadatan: 1.57
   capacity: 10.0
   sumber_faktor: data_gmaps_koridor_timur
 - from: U
   to: T
-  weight: 792.0
+  weight: 706.5
   jarak_m: 450
-  faktor_kepadatan: 1.76
+  faktor_kepadatan: 1.57
   capacity: 10.0
   sumber_faktor: data_gmaps_koridor_timur
 - from: U
   to: V
-  weight: 528.0
+  weight: 471.0
   jarak_m: 300
-  faktor_kepadatan: 1.76
+  faktor_kepadatan: 1.57
   capacity: 10.0
   sumber_faktor: data_gmaps_koridor_timur
 - from: V
   to: U
-  weight: 528.0
+  weight: 471.0
   jarak_m: 300
-  faktor_kepadatan: 1.76
+  faktor_kepadatan: 1.57
   capacity: 10.0
   sumber_faktor: data_gmaps_koridor_timur
 - from: V
   to: K
-  weight: 422.4
+  weight: 376.8
   jarak_m: 240
-  faktor_kepadatan: 1.76
+  faktor_kepadatan: 1.57
   capacity: 10.0
   sumber_faktor: data_gmaps_koridor_timur
 - from: K
   to: V
-  weight: 422.4
+  weight: 376.8
   jarak_m: 240
-  faktor_kepadatan: 1.76
+  faktor_kepadatan: 1.57
   capacity: 10.0
   sumber_faktor: data_gmaps_koridor_timur
 - from: K
   to: E
-  weight: 616.0
+  weight: 549.5
   jarak_m: 350
-  faktor_kepadatan: 1.76
+  faktor_kepadatan: 1.57
   capacity: 10.0
   sumber_faktor: data_gmaps_koridor_timur
 - from: E
   to: K
-  weight: 616.0
+  weight: 549.5
   jarak_m: 350
-  faktor_kepadatan: 1.76
+  faktor_kepadatan: 1.57
   capacity: 10.0
   sumber_faktor: data_gmaps_koridor_timur
 - from: I
   to: J
-  weight: 1496.0
+  weight: 1334.5
   jarak_m: 850
-  faktor_kepadatan: 1.76
+  faktor_kepadatan: 1.57
   capacity: 10.0
   sumber_faktor: data_gmaps_koridor_timur
 - from: J
   to: I
-  weight: 1496.0
+  weight: 1334.5
   jarak_m: 850
-  faktor_kepadatan: 1.76
+  faktor_kepadatan: 1.57
   capacity: 10.0
   sumber_faktor: data_gmaps_koridor_timur
 - from: J
   to: U
-  weight: 422.4
+  weight: 376.8
   jarak_m: 240
-  faktor_kepadatan: 1.76
+  faktor_kepadatan: 1.57
   capacity: 10.0
   sumber_faktor: data_gmaps_koridor_timur
 - from: U
   to: J
-  weight: 422.4
+  weight: 376.8
   jarak_m: 240
-  faktor_kepadatan: 1.76
+  faktor_kepadatan: 1.57
   capacity: 10.0
   sumber_faktor: data_gmaps_koridor_timur
 execution_plan:
