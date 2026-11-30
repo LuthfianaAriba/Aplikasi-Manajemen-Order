@@ -12,6 +12,8 @@ class StaticDijkstra(BaseGraphAlgorithm):
         super().__init__(graph)
         self.dist = {}
         self.parent = {}
+        self.expansions = 0           # total simpul yang diproses (kumulatif)
+        self.last_expansions = 0      # simpul yang diproses pada pemanggilan run() terakhir
 
     def run(self, start_node: int, goal_node: int):
         self.dist = {node: float("inf") for node in self.graph.nodes}
@@ -30,11 +32,18 @@ class StaticDijkstra(BaseGraphAlgorithm):
             },
         )
 
+        expanded = 0
         while pq:
             current_dist, u = heapq.heappop(pq)
 
             if current_dist > self.dist[u]:
                 continue
+
+            # Simpul ini diproses (dikeluarkan dari antrean dengan jarak final).
+            # Satuan yang sama dengan penghitung `expansions` milik D* Lite.
+            expanded += 1
+            self.expansions += 1
+            self.last_expansions = expanded
 
             if u == goal_node:
                 # Rekonstruksi Rute
@@ -53,6 +62,7 @@ class StaticDijkstra(BaseGraphAlgorithm):
                         "active_path": path,
                         "total_cost": current_dist,
                         "distance_table": self.dist.copy(),
+                        "expanded_nodes": expanded,
                     },
                 )
                 return path, current_dist
@@ -82,6 +92,7 @@ class StaticDijkstra(BaseGraphAlgorithm):
                         },
                     )
 
+        self.last_expansions = expanded
         return [], float("inf")
 
     def handle_dynamic_event(self, event_data: dict):

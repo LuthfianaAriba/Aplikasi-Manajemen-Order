@@ -86,3 +86,27 @@ def test_dijkstra_tracing_logs(loaded_scenario):
     assert "event_type" in first_log
     assert "mutations" in first_log
     assert first_log["event_type"] == "INITIALIZATION"
+
+def test_dijkstra_expansion_counter(loaded_scenario):
+    """Penghitung ekspansi simpul: dipakai membandingkan Dijkstra dengan D* Lite dalam satuan yang sama."""
+    model, plan = loaded_scenario
+    solver = StaticDijkstra(model)
+    n_nodes = len(model.nx_graph.nodes)
+
+    solver.run(plan["start_node"], plan["goal_node"])
+    awal = solver.last_expansions
+    assert 0 < awal <= n_nodes, f"Ekspansi awal tidak masuk akal: {awal}"
+    assert solver.expansions == awal
+
+    event = plan["events"][0]
+    solver.handle_dynamic_event({
+        "edge": tuple(event["target_edge"]), "new_weight": event["new_weight"],
+        "start": plan["start_node"], "goal": plan["goal_node"],
+    })
+    # Dijkstra mencari ulang dari nol: ekspansi bersifat kumulatif, last_expansions hanya fase terakhir.
+    assert 0 < solver.last_expansions <= n_nodes
+    assert solver.expansions == awal + solver.last_expansions
+
+    # Angka di log PATH_FOUND terakhir harus sama dengan penghitungnya.
+    found = [log for log in solver.delta_logs if log["event_type"] == "PATH_FOUND"][-1]
+    assert found["mutations"]["expanded_nodes"] == solver.last_expansions
