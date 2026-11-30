@@ -8,7 +8,6 @@
 | `algorithms/pathfinding/dstar_lite.py` | Algoritma advance: **D\* Lite** (incremental repair), terdaftar sebagai `dstar_lite` |
 | `scripts/run_regol.py` | Pipeline: jalankan Dijkstra vs D\* Lite, cetak perbandingan (ekspansi simpul, waktu) |
 | `scripts/visualisasi.py` | Fungsi gambar graf murni (titik dan garis, tanpa peta): `LAYOUT`, `draw()` |
-| `docs/analisis_hasil.md` | Hasil benchmark dan analisis Dijkstra vs D\* Lite |
 | `tests/test_dstar_lite.py` | Tes: audit scaffolding, rute yang diharapkan, D\* Lite = Dijkstra di semua skenario pathfinding |
 | `tests/test_dijkstra.py`, `tests/test_scenario_loader.py` | Disesuaikan ke kasus Regol; bobot diperiksa terhadap YAML (jarak x faktor) dan networkx, tanpa angka tetap, jadi tidak patah saat bobot diperbarui |
 | `assets/peta_regol.png` | Peta latar (screenshot Google Maps), opsional, hanya dipakai oleh `--peta` |
