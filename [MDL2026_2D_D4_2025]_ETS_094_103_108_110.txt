@@ -1,0 +1,69 @@
+==================================================
+README
+Tugas Besar Matematika Diskrit Lanjut - Kelas D
+Studi Kasus: 3 Pohon Tumbang di Alun-alun Regol, Bandung
+Path Finding: Dijkstra vs D* Lite
+==================================================
+
+1. IDENTITAS KELOMPOK
+---------------------
+Mata Kuliah : Matematika Diskrit Lanjut
+Kelas       : D
+Kelompok    : 4 orang
+
+Anggota:
+  1. Luthfiana Ariba Kusna - 251524110
+  2. Kayla Mutiara Budiman - 251524108
+  3. Abdillah Mahfudin Al Khayis - 251524094
+  4. Ghevira Alviani Kamila - 251524103
+
+
+2. DESKRIPSI SINGKAT APLIKASI
+-----------------------------
+Aplikasi ini mensimulasikan pencarian jalur (path finding) pada peta
+Alun-alun Regol, Bandung, ketika terjadi 3 pohon tumbang yang menutup
+sebagian jalan. Jalan dimodelkan sebagai graf, lalu dibandingkan dua
+algoritma:
+  - Dijkstra
+  - D* Lite
+Aplikasi juga menyediakan visualisasi jalur dan analisis sensitivitas.
+
+
+3. TUTORIAL CARA PENGGUNAAN APLIKASI
+------------------------------------
+a. Clone repository
+     git clone https://github.com/LuthfianaAriba/pohon-tumbang-pathfinding.git
+     cd pohon-tumbang-pathfinding
+
+b. Install dependensi dan jalankan aplikasi
+
+pip install -r requirements.txt
+python -m scripts.run_regol --show      # tampilkan gambar + tabel perbandingan
+python -m scripts.run_regol             # hanya simpan gambar ke folder output/
+python -m scripts.run_regol --peta      # + gambar graf di atas screenshot peta (output/*_peta.png)
+python -m scripts.run_regol --osm       # + gambar graf di atas peta OpenStreetMap asli (output/*_osm.png), lihat bagian di bawah
+python -m scripts.run_simulation cases/scenarios/case_03_pohon_tumbang_regol.yaml            
+python -m scripts.run_simulation cases/scenarios/case_03_pohon_tumbang_regol.yaml -a dstar_lite   
+python -m scripts.run_benchmark cases/scenarios/case_03_pohon_tumbang_regol.yaml -a dstar_lite
+pytest
+
+c. Menggunakan aplikasi
+     1. Buka aplikasi; peta/graf Alun-alun Regol akan tampil.
+     2. Pilih titik awal (start) dan titik tujuan (goal).
+     3. Pilih algoritma: Dijkstra atau D* Lite.
+     4. Tandai/aktifkan lokasi pohon tumbang (3 titik) sebagai
+        rintangan pada graf.
+     5. Jalankan pencarian; jalur hasil akan divisualisasikan pada peta.
+     6. Bandingkan hasil kedua algoritma (panjang jalur, node yang
+        dieksplorasi, dan respons terhadap perubahan rintangan).
+     7. Ubah parameter/bobot untuk melihat analisis sensitivitas.
+
+
+4. LINK GITHUB
+--------------
+https://github.com/LuthfianaAriba/pohon-tumbang-pathfinding.git
+
+
+5. LINK YOUTUBE VIDEO
+---------------------
+https://youtu.be/rOIwUC2s1yg
